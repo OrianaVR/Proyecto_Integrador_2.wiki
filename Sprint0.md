@@ -155,11 +155,14 @@ GPS Movil Col: La tercera solución es GPS Movil Col, de la empresa Skytech Logi
 <img width="986" height="1013" alt="Story_Mapping_BikeLeasing" src="https://github.com/user-attachments/assets/8cfd9117-ebb6-4f37-9cb3-f9465e4d96fc" />
 
 
-[STORY MAPPING](https://miro.com/welcomeonboard/VEhCT29VdHFka2lsSFpzTjYxSWIrK3A0RW1mMXM5TXdVSVM5eHV2UjA0NGo4My9iUDJRYjM1b2RTaktrbjFjRjM3c2thRHJpVlJxV2lBeVg0ejdJK3hnK1ZMNmJSOEhrNUVKU25GdEU5UitlVW9BSWdtekxWSkprOXlsTEwxNFlNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=15960086887)
+LINK : [STORY MAPPING](https://miro.com/welcomeonboard/VEhCT29VdHFka2lsSFpzTjYxSWIrK3A0RW1mMXM5TXdVSVM5eHV2UjA0NGo4My9iUDJRYjM1b2RTaktrbjFjRjM3c2thRHJpVlJxV2lBeVg0ejdJK3hnK1ZMNmJSOEhrNUVKU25GdEU5UitlVW9BSWdtekxWSkprOXlsTEwxNFlNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=15960086887)
 
 ***
 
 ### Backlog
+
+<img width="1294" height="560" alt="image" src="https://github.com/user-attachments/assets/8ddd6121-18da-4e12-bb3f-e2894f2c6920" />
+
 
 LINK : [BACKLOG](https://github.com/users/OrianaVR/projects/5)
 
@@ -217,7 +220,7 @@ Justifique el diseño propuesto, acorde al tipo de aplicación y los requisitos 
 
 
 
-[MOCKUP INTERACTIVO](https://www.figma.com/make/Qbc0kAjPMiWhV6mZoB8KAB/Dashboard-de-administraci%C3%B3n-de-leasing?fullscreen=1&t=tO6DPTELmYABXXdq-1&code-node-id=0-6)
+LINK : [MOCKUP INTERACTIVO](https://www.figma.com/make/Qbc0kAjPMiWhV6mZoB8KAB/Dashboard-de-administraci%C3%B3n-de-leasing?fullscreen=1&t=tO6DPTELmYABXXdq-1&code-node-id=0-6)
 
 ### Prueba de prototipo
 
