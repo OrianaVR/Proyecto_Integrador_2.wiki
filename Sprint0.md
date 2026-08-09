@@ -106,32 +106,35 @@ El sistema interactúa con los siguientes tipos de usuarios y sistemas externos:
 
 > 2. Análisis de documentación existente: se revisó la hoja de Excel que el equipo administrativo usa actualmente para calcular los pagos semanales, con el fin de identificar los datos, cálculos y pasos que el sistema debe reproducir o automatizar.
 
-**Lista de requisitos funcionales **
+**Lista de requisitos funcionales** 
 
-RF01 El sistema debe permitir registrar clientes (riders) con sus datos personales y su contrato de leasing. 
+> **RF01** El sistema debe permitir registrar clientes (riders) con sus datos personales y su contrato de leasing. 
 
-RF02 El sistema debe permitir registrar cada motocicleta y asociarla a su cliente correspondiente. 
+> **RF02** El sistema debe permitir registrar cada motocicleta y asociarla a su cliente correspondiente. 
 
-RF03 El sistema debe calcular automáticamente el valor a pagar cada semana por cliente, incluyendo la cuota fija más multas de tránsito o excedentes cuando apliquen. 
+> **RF03** El sistema debe calcular automáticamente el valor a pagar cada semana por cliente, incluyendo la cuota fija más multas de tránsito o excedentes cuando apliquen. 
 
-RF04 El sistema debe enviar notificaciones automáticas de cobro a cada cliente indicando el valor exacto a pagar. 
+> **RF04** El sistema debe enviar notificaciones automáticas de cobro a cada cliente indicando el valor exacto a pagar. 
 
-RF05 El sistema debe permitir registrar el pago realizado por el cliente (de forma manual o mediante validación de comprobante).
+> **RF05** El sistema debe permitir registrar el pago realizado por el cliente (de forma manual o mediante validación de comprobante).
 
-RF06 El sistema debe verificar automáticamente si el pago fue realizado dentro del plazo establecido. 
+> **RF06** El sistema debe verificar automáticamente si el pago fue realizado dentro del plazo establecido. 
 
-RF07 El sistema debe enviar, mediante integración con la plataforma de GPS (vía n8n), el comando de apagado remoto de la moto cuando el cliente no pague a tiempo. 
-RF08 El sistema debe enviar el comando de encendido remoto de la moto una vez se confirme el pago. 
+> **RF07** El sistema debe enviar, mediante integración con la plataforma de GPS (vía n8n), el comando de apagado remoto de la moto cuando el cliente no pague a tiempo. 
+> RF08 El sistema debe enviar el comando de encendido remoto de la moto una vez se confirme el pago. 
 
-RF09 El sistema debe permitir al cliente consultar su historial de pagos, cuotas pendientes y cargos adicionales (multas/excedentes). 
+> **RF09** El sistema debe permitir al cliente consultar su historial de pagos, cuotas pendientes y cargos adicionales (multas/excedentes). 
 
-RF10 El sistema debe ofrecer un panel administrativo donde el operador consulte el estado general de la cartera (clientes al día, en mora, pagos pendientes de verificar). 
+> **RF10** El sistema debe ofrecer un panel administrativo donde el operador consulte el estado general de la cartera (clientes al día, en mora, pagos pendientes de verificar). 
 
-RF11 El sistema debe permitir al operador confirmar manualmente pagos cuando la verificación automática no sea concluyente. 
+> **RF11** El sistema debe permitir al operador confirmar manualmente pagos cuando la verificación automática no sea concluyente. 
 
-RF12 El sistema debe permitir gestionar casos excepcionales, como acuerdos de pago o ajustes en el valor de la cuota de un cliente específico. 
+> **RF12** El sistema debe permitir gestionar casos excepcionales, como acuerdos de pago o ajustes en el valor de la cuota de un cliente específico. 
 
-RF13 El sistema debe generar reportes financieros generales del negocio para la empresa. 
+> **RF13** El sistema debe generar reportes financieros generales del negocio para la empresa. 
+
+
+***
 
 
 ### Análisis de la competencia
@@ -149,7 +152,10 @@ GPS Movil Col: La tercera solución es GPS Movil Col, de la empresa Skytech Logi
 
 ### Story Mapping
 
-[Story Mapping](https://miro.com/welcomeonboard/VEhCT29VdHFka2lsSFpzTjYxSWIrK3A0RW1mMXM5TXdVSVM5eHV2UjA0NGo4My9iUDJRYjM1b2RTaktrbjFjRjM3c2thRHJpVlJxV2lBeVg0ejdJK3hnK1ZMNmJSOEhrNUVKU25GdEU5UitlVW9BSWdtekxWSkprOXlsTEwxNFlNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=15960086887)
+<img width="986" height="1013" alt="Story_Mapping_BikeLeasing" src="https://github.com/user-attachments/assets/8cfd9117-ebb6-4f37-9cb3-f9465e4d96fc" />
+
+
+[STORY MAPPING](https://miro.com/welcomeonboard/VEhCT29VdHFka2lsSFpzTjYxSWIrK3A0RW1mMXM5TXdVSVM5eHV2UjA0NGo4My9iUDJRYjM1b2RTaktrbjFjRjM3c2thRHJpVlJxV2lBeVg0ejdJK3hnK1ZMNmJSOEhrNUVKU25GdEU5UitlVW9BSWdtekxWSkprOXlsTEwxNFlNakdSWkpBejJWRjJhRnhhb1UwcS9BPT0hdjE=?share_link_id=15960086887)
 
 ***
 
@@ -208,7 +214,8 @@ Justifique el diseño propuesto, acorde al tipo de aplicación y los requisitos 
 <img width="1364" height="627" alt="image" src="https://github.com/user-attachments/assets/58642c86-6dcb-483d-8eb3-7af2ad543e54" />
 
 
-[Mockup Iteractivo](https://www.figma.com/make/Qbc0kAjPMiWhV6mZoB8KAB/Dashboard-de-administraci%C3%B3n-de-leasing?fullscreen=1&t=tO6DPTELmYABXXdq-1&code-node-id=0-6)
+
+[MOCKUP INTERACTIVO](https://www.figma.com/make/Qbc0kAjPMiWhV6mZoB8KAB/Dashboard-de-administraci%C3%B3n-de-leasing?fullscreen=1&t=tO6DPTELmYABXXdq-1&code-node-id=0-6)
 
 ### Prueba de prototipo
 
