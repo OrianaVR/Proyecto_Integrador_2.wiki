@@ -222,6 +222,7 @@ Justifique el diseño propuesto, acorde al tipo de aplicación y los requisitos 
 <img width="1354" height="587" alt="image" src="https://github.com/user-attachments/assets/5af4429b-9848-4ee5-b875-2bdc04c46f86" />
 <img width="1359" height="630" alt="image" src="https://github.com/user-attachments/assets/ca388a45-11c2-45d0-afef-be6bfec6803d" />
 <img width="1362" height="612" alt="image" src="https://github.com/user-attachments/assets/e8216ea4-7ec1-4f62-8503-150731ae79fe" />
+<img width="1329" height="628" alt="image" src="https://github.com/user-attachments/assets/22dbe6f1-1e5f-4087-a37b-1500a6f714e9" />
 
 
 
