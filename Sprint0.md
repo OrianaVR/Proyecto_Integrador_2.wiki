@@ -15,6 +15,9 @@ Este proceso es lento, propenso a errores humanos, y depende completamente de qu
 
 ### Personas y roles del proyecto
 
+
+***
+
 ### Público objetivo y contexto
 
 El sistema interactúa con los siguientes tipos de usuarios y sistemas externos:
@@ -36,6 +39,8 @@ El sistema interactúa con los siguientes tipos de usuarios y sistemas externos:
 * **Base de datos financiera:** repositorio donde se almacena el historial de cuotas, pagos, multas y excedentes de cada cliente, y que alimenta el módulo de consulta tanto para la empresa como para el cliente.
 
 
+***
+
 ### Descripción del proceso de interacción
 
 **Cliente (rider):**
@@ -51,6 +56,10 @@ El sistema interactúa con los siguientes tipos de usuarios y sistemas externos:
 2. En caso de que el sistema no logre verificar un pago automáticamente (por ejemplo, comprobantes ambiguos), el operador puede revisar y confirmar manualmente.
 3. Gestiona casos excepcionales, como acuerdos de pago o ajustes en el valor de la cuota de un cliente específico.
 4. Consulta reportes financieros generales del negocio.
+
+
+***
+
 
 ### Glosario de términos
 
