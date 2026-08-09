@@ -25,7 +25,7 @@ El sistema interactúa con los siguientes tipos de usuarios y sistemas externos:
 
 **Usuarios humanos:**
 
-* **Cliente / Arrendatario (rider): **persona natural que trabaja con plataformas de domicilios o transporte (Rappi, Didi, etc.) y ha adquirido una motocicleta bajo la modalidad de leasing con la empresa. Interactúa con el sistema para recibir notificaciones de cobro, realizar el pago de su cuota semanal, y consultar el estado de su leasing (cuotas pagadas, pendientes, multas o excedentes).
+* **Cliente / Arrendatario (rider):** persona natural que trabaja con plataformas de domicilios o transporte (Rappi, Didi, etc.) y ha adquirido una motocicleta bajo la modalidad de leasing con la empresa. Interactúa con el sistema para recibir notificaciones de cobro, realizar el pago de su cuota semanal, y consultar el estado de su leasing (cuotas pagadas, pendientes, multas o excedentes).
 
 * **Administrador / Operador de la empresa:** empleado de la empresa de leasing encargado de supervisar la cartera de clientes, verificar pagos, gestionar excepciones (como acuerdos de pago o casos especiales), y consultar reportes financieros generales del negocio.
 
