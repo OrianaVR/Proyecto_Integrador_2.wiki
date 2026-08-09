@@ -218,6 +218,10 @@ Justifique el diseño propuesto, acorde al tipo de aplicación y los requisitos 
 ### Prototipo
 
 <img width="1364" height="627" alt="image" src="https://github.com/user-attachments/assets/58642c86-6dcb-483d-8eb3-7af2ad543e54" />
+<img width="1360" height="626" alt="image" src="https://github.com/user-attachments/assets/eee11a70-7f2e-49d0-87c5-d758b569542e" />
+<img width="1354" height="587" alt="image" src="https://github.com/user-attachments/assets/5af4429b-9848-4ee5-b875-2bdc04c46f86" />
+<img width="1359" height="630" alt="image" src="https://github.com/user-attachments/assets/ca388a45-11c2-45d0-afef-be6bfec6803d" />
+<img width="1362" height="612" alt="image" src="https://github.com/user-attachments/assets/e8216ea4-7ec1-4f62-8503-150731ae79fe" />
 
 
 
