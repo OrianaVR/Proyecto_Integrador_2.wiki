@@ -179,35 +179,91 @@ LINK : [BACKLOG](https://trello.com/invite/b/6a77b974358cdccca25cb532/ATTI5eceba
 
 ### Alcance
 
-Se refiere al alcance que tendrá el MVP a desarrollar con respecto a la solución completa planteada.
-
+El MVP se enfoca en resolver el flujo operativo central del leasing (cálculo, cobro y control del vehículo), dejando para fases posteriores las funcionalidades de mayor complejidad o menor urgencia.
+ 
+**Incluido en el MVP:**
+- Registro y gestión de clientes, motocicletas y contratos de leasing.
+- Cálculo automático de la cuota semanal (cuota fija + multas/recargos cuando existan).
+- Envío automático de recordatorios de pago por WhatsApp, respetando el ciclo semanal (cobro los miércoles).
+- Registro de pagos y actualización del estado de cuenta en tiempo real.
+- Integración con el GPS existente para encender/apagar la moto según estado de pago, con modo semiautomático de respaldo si la automatización completa no puede validarse a tiempo.
+- Módulo financiero básico: consulta de historial de pagos y estado del contrato, tanto para la empresa como para el cliente.
+**Fuera del alcance del MVP (fases futuras):**
+- Módulo de inteligencia artificial para scoring de riesgo de incumplimiento.
+- Integraciones con software contable externo (Siigo, Alegra).
+- Pasarela de pagos automatizada (en el MVP la verificación puede requerir confirmación manual del comprobante).
+- Soporte multiempresa (multi-tenant) — el MVP se diseña para una sola empresa cliente.
+- Aplicación móvil nativa (el MVP es una aplicación web responsive).
 
 ***
 
 
 ### Dimensiones del sistema y Requisitos no funcionales
 
-Descripción de tiempos esperados en el sistema, cantidad de usuarios que lo usaran, peticiones a recibir por segundo, y otras dimensiones y medidas que den claridad sobre el tamaño de los escenarios donde será usado el sistema.Adicionar cualesquiera otros requisitos no funcionales a tener en cuenta, como seguridad, accesibilidad, usabilidad, etc.
+**Dimensiones esperadas:**
+ 
+| Dimensión | Valor esperado |
+|---|---|
+| Usuarios administrativos/cobranza concurrentes | 3 – 15 |
+| Clientes / motocicletas gestionadas | 100 – 1.000 |
+| Carga de trabajo | Concentrada entre martes en la noche y miércoles (día de cobro) |
+| Peticiones por segundo | Bajas (decenas de operaciones concurrentes, no miles) |
+| Tiempo de respuesta esperado | < 2 segundos en consultas y registros del panel administrativo |
+ 
+**Requisitos no funcionales:**
+- **Seguridad:** autenticación con JWT, control de acceso basado en roles (administrador, cobranza, cliente), cifrado de datos en tránsito (HTTPS) y en reposo.
+- **Disponibilidad:** operatividad garantizada especialmente el día de cobro (miércoles); uptime objetivo cercano al 99%.
+- **Usabilidad:** interfaz simple y clara para personal no necesariamente técnico.
+- **Accesibilidad:** diseño responsive para computador y dispositivos móviles, ya que el personal de cobranza puede operar en campo.
+- **Auditabilidad:** registro histórico (logs) de cada acción financiera y de cada cambio de estado de la motocicleta, para trazabilidad ante disputas.
+- **Escalabilidad:** arquitectura modular que permita crecer en número de clientes/motos sin rediseño mayor, y que facilite añadir el módulo de IA más adelante.
+- **Mantenibilidad:** separación clara de responsabilidades entre frontend, backend, automatización e integración con terceros.
 
 ***
 
 ### Modelado del dominio
 
-Enumerar y describir las principales entidades que componen el dominio del negocio y la solución planteada.Incluir algún diagrama que muestre cómo se relacionan estas entidades. Por ejemplo: diagrama de clases, diagrama entidad relación, diagrama de contextos acotados, etc.
+| Entidad | Descripción |
+|---|---|
+| **Cliente** | Persona que arrienda la motocicleta; incluye datos de contacto y estado general de la relación. |
+| **Contrato** | Acuerdo de leasing entre cliente y empresa; define el valor de la cuota fija y la vigencia. |
+| **Motocicleta** | Vehículo arrendado, con su identificador y el dispositivo GPS asociado. |
+| **Cuota** | Obligación semanal derivada del contrato, con periodo, valor y estado (pendiente, pagada, vencida). |
+| **Multa / Recargo** | Cargo adicional asociado a una cuota específica (por ejemplo, una multa de tránsito). |
+| **Pago** | Transacción registrada que abona a una o varias cuotas. |
+| **Estado Moto** | Histórico de encendido/apagado de la motocicleta, vinculado a la razón (pago/incumplimiento). |
+| **Usuario** | Personal interno del sistema (administrador, cobranza) con su rol asociado. |
+ 
+<img width="1139" height="2069" alt="image" src="https://github.com/user-attachments/assets/a2148c64-5439-48c2-8bc8-da40635fd137" />
+
 
 ***
 
 ### Descripción de los componentes
 
-Enumerar y describir los componentes y subsistemas de la arquitectura del proyecto. Especificar las tecnologías que se van a utilizar para implementar dicho componente.
-Un componente es una parte modular, que desempeña una función específica dentro de un sistema y puede interactuar con otros componentes a través de interfaces.
+| Componente | Tecnología | Responsabilidad |
+|---|---|---|
+| **Frontend web** | Next.js + Tailwind CSS | Panel administrativo para el personal de cobranza/operaciones y portal de consulta para el cliente final. Consume la API del backend vía HTTP. |
+| **Backend / API** | Node.js con NestJS | Contiene la lógica de negocio (cálculo de cuotas, gestión de pagos, clientes, motos, contratos) y expone endpoints REST consumidos por el frontend y por n8n. |
+| **Base de datos** | PostgreSQL | Almacena de forma relacional toda la información del dominio, garantizando integridad y trazabilidad. |
+| **Motor de automatización** | n8n (self-hosted) | Orquesta procesos programados (cálculo semanal de cuotas, disparo de recordatorios) y la integración con la app del proveedor de GPS. |
+| **Servicio de notificaciones** | WhatsApp Business API / Email | Canal por el cual se entregan los recordatorios de pago y confirmaciones, invocado desde n8n. |
+| **Integración GPS** | Flujo dentro de n8n | Interactúa con la app del proveedor de GPS para encender/apagar la motocicleta; incluye el flujo de respaldo semiautomático. |
+| **Módulo de autenticación y autorización** | JWT | Gestiona el acceso mediante roles diferenciados (administrador, cobranza, cliente), integrado en el backend. |
+| **Infraestructura cloud** | Railway / Render / DigitalOcean | Hospeda backend, base de datos y n8n. |
 
 ***
 
 ### Diagrama de componentes del sistema
 
-Diagrama que muestre la solución arquitectónica del sistema.
-Justifique el diseño propuesto, acorde al tipo de aplicación y los requisitos no funcionales prioritarios
+<img width="2200" height="1848" alt="image" src="https://github.com/user-attachments/assets/a18cd962-3194-4776-900f-fd958a5ab3a7" />
+
+- **Arquitectura por capas en lugar de microservicios:** dado el volumen esperado (decenas de operaciones concurrentes, cientos de clientes), una arquitectura modular pero desplegada como una unidad reduce la complejidad operativa y el costo, sin sacrificar la posibilidad de separar componentes en el futuro (por ejemplo, aislar el módulo de IA como servicio independiente).
+- **PostgreSQL como base de datos relacional:** las entidades del dominio (cliente, contrato, cuota, multa, pago) tienen relaciones fuertes entre sí y requieren integridad transaccional, algo que un motor relacional garantiza mejor que uno NoSQL para este tipo de información financiera.
+- **n8n como capa de automatización separada del backend:** aísla el punto de mayor riesgo técnico del proyecto —la integración con el proveedor de GPS sin API pública— del núcleo del sistema. Si esta automatización falla o debe ajustarse, no compromete la disponibilidad del backend ni de la base de datos, y permite implementar el flujo de respaldo semiautomático sin rediseñar el resto de la arquitectura.
+- **Autenticación basada en JWT con roles diferenciados:** responde directamente al requisito no funcional de seguridad, separando claramente lo que puede hacer el personal administrativo de lo que puede ver el cliente final.
+- **Infraestructura cloud liviana:** al no requerir alta concurrencia ni procesamiento intensivo, un proveedor como Railway o Render ofrece el balance adecuado entre costo, simplicidad de despliegue y disponibilidad para una empresa pyme.
+- **Separación entre notificaciones y lógica de negocio:** el servicio de notificaciones se invoca desde n8n en lugar de estar embebido en el backend, lo que facilita cambiar de proveedor de mensajería en el futuro sin tocar la lógica central del sistema.
 
 
 
