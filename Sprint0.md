@@ -1,5 +1,5 @@
 
-# Definicion del Producto
+# Definición del Producto
 
 ## Sección 1. Generalidades del Proyecto
 
@@ -74,25 +74,25 @@ El sistema interactúa con los siguientes tipos de usuarios y sistemas externos:
 
 ### Glosario de términos
 
-* Leasing: modalidad de financiamiento mediante la cual la empresa entrega una motocicleta al cliente a cambio de pagos periódicos, manteniendo la propiedad del vehículo hasta el cumplimiento del contrato.
+* **Leasing:** modalidad de financiamiento mediante la cual la empresa entrega una motocicleta al cliente a cambio de pagos periódicos, manteniendo la propiedad del vehículo hasta el cumplimiento del contrato.
 
-* Cuota: valor fijo semanal que el cliente debe pagar por el uso de la motocicleta bajo el contrato de leasing.
+* **Cuota:** valor fijo semanal que el cliente debe pagar por el uso de la motocicleta bajo el contrato de leasing.
 
-* Excedente: valor adicional a la cuota fija que un cliente debe pagar por conceptos distintos al leasing (ej. daños, servicios adicionales).
+* **Excedente:** valor adicional a la cuota fija que un cliente debe pagar por conceptos distintos al leasing (ej. daños, servicios adicionales).
 
-* Mora: situación en la que un cliente no realiza el pago de su cuota dentro del plazo establecido.
+* **Mora:** situación en la que un cliente no realiza el pago de su cuota dentro del plazo establecido.
 
-* Bloqueo/apagado remoto: acción de desactivar el motor de la motocicleta a distancia mediante un comando enviado a través del sistema de GPS.
+* **Bloqueo/apagado remoto:** acción de desactivar el motor de la motocicleta a distancia mediante un comando enviado a través del sistema de GPS.
 
-* Rider: persona que trabaja como repartidor o conductor para plataformas de domicilios o transporte bajo demanda (ej. Rappi, Didi).
+* **Rider:** persona que trabaja como repartidor o conductor para plataformas de domicilios o transporte bajo demanda (ej. Rappi, Didi).
 
-* Gig economy (economía de plataformas): modelo laboral en el que las personas trabajan de forma independiente y flexible a través de plataformas digitales, recibiendo pagos periódicos (usualmente semanales) por su labor.
+* **Gig economy (economía de plataformas):** modelo laboral en el que las personas trabajan de forma independiente y flexible a través de plataformas digitales, recibiendo pagos periódicos (usualmente semanales) por su labor.
 
-* n8n: herramienta de automatización de flujos de trabajo (workflow automation) de código abierto, utilizada para conectar sistemas o aplicaciones que no cuentan con una API pública disponible, mediante la automatización de acciones dentro de su interfaz.
+* **n8n:** herramienta de automatización de flujos de trabajo (workflow automation) de código abierto, utilizada para conectar sistemas o aplicaciones que no cuentan con una API pública disponible, mediante la automatización de acciones dentro de su interfaz.
 
-* API (Application Programming Interface): interfaz que permite que dos sistemas de software se comuniquen entre sí de forma directa; en este proyecto, es relevante porque la plataforma de GPS utilizada por la empresa no ofrece una API pública.
+* **API (Application Programming Interface):** interfaz que permite que dos sistemas de software se comuniquen entre sí de forma directa; en este proyecto, es relevante porque la plataforma de GPS utilizada por la empresa no ofrece una API pública.
 
-* Cartera: conjunto total de clientes y contratos de leasing activos que administra la empresa.
+* **Cartera:** conjunto total de clientes y contratos de leasing activos que administra la empresa.
 
 
 ***
