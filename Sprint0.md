@@ -9,6 +9,10 @@ La empresa con la que trabajamos ofrece leasing de motocicletas a personas que t
 
 Este proceso es lento, propenso a errores humanos, y depende completamente de que un operador esté disponible para ejecutar cada paso.La solución de software que proponemos automatiza este flujo de extremo a extremo: envía recordatorios de pago automáticos, identifica con precisión cuánto debe pagar cada cliente, registra los pagos en tiempo real en un módulo financiero consultable tanto por la empresa como por el cliente, y controla el encendido/apagado del vehículo según el estado del pago, integrándose con el sistema de GPS que la empresa ya utiliza. De esta forma, se elimina la dependencia de procesos manuales, se reduce el margen de error y se agiliza la gestión de cobro y cartera.
 
+
+***
+
+
 ### Personas y roles del proyecto
 
 ### Público objetivo y contexto
