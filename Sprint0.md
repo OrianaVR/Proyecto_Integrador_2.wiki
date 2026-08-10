@@ -19,7 +19,7 @@ Este proceso es lento, propenso a errores humanos, y depende completamente de qu
 |---|---|---|---|
 | Santiago Agudelo Burgos | rentamotosbc@gmail.com |<img src="https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/PHOTO-2026-08-08-17-48-54.jpg" width="80">  | Product Owner |
 | Yan Frank Ríos López | yfriosl@eafit.edu.co |<img src="https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/PHOTO-2026-08-10-17-49-18.jpg" width="80">  | Developer |
-| Oriana Nawal | novaloyesr@eafit.edu.co |<img src="" width="80">  | Scrum Master |
+| Oriana Nawal | novaloyesr@eafit.edu.co |<img src="https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/IMG_3158.JPG" width="80">  | Scrum Master |
 | Ana Sofía Angarita Barrios | asangaritb@eafit.edu.co | <img src="https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/WhatsApp%20Image%202026-08-08%20at%2017.44.34.jpeg" width="80"> | UI Designer |
 | Estefania Ramirez Gómez | eramirezg2@eafit.edu.co | <img src="https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/WhatsApp%20Image%202026-08-09%20at%2013.14.09.jpeg" width="80">| QA |
 | Luis Miguel Mira Mejia | lmmiram@eafit.edu.co | <img src="https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/WhatsApp%20Image%202026-08-08%20at%2017.48.28.jpeg" width="80"> | Developer |
