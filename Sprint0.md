@@ -285,7 +285,7 @@ El MVP se enfoca en resolver el flujo operativo central del leasing (cálculo, c
 LINK : [MOCKUP INTERACTIVO](https://www.figma.com/make/Qbc0kAjPMiWhV6mZoB8KAB/Dashboard-de-administraci%C3%B3n-de-leasing?fullscreen=1&t=tO6DPTELmYABXXdq-1&code-node-id=0-6)
 
 ### Prueba de prototipo
-
+No fue posible presentar el prototipo de diseño al product owner ya que este se encuentra en un viaje. No tenemos la potestad de decir si los diseños fueron aceptados o no. Para la próxima reunión con el product owner se espera presentarle los diseños y determinar cual sera el diseño definitivo
 
 
 
