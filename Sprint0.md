@@ -165,7 +165,6 @@ LINK : [STORY MAPPING](https://miro.com/welcomeonboard/VEhCT29VdHFka2lsSFpzTjYxS
 <img width="1294" height="560" alt="image" src="https://github.com/user-attachments/assets/8ddd6121-18da-4e12-bb3f-e2894f2c6920" />
 
 LINK PRINCIPAL : [BACKLOG](https://github.com/users/OrianaVR/projects/5)
-LINK : [BACKLOG](https://trello.com/invite/b/6a77b974358cdccca25cb532/ATTI5eceba539bdad3e655960b02a666d4b1437DB456/product-backlog-leasing-bikes)
 
 
 ***
