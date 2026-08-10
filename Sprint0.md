@@ -15,6 +15,14 @@ Este proceso es lento, propenso a errores humanos, y depende completamente de qu
 
 ### Personas y roles del proyecto
 
+| Nombre | Correo institucional | Foto | Rol |
+|---|---|---|---|
+| Santiago Agudelo Burgos | rentamotosbc@gmail.com | | Product Owner |
+| Yan Frank Ríos López | yfriosl@eafit.edu.co | | Developer |
+| Oriana Nawal | novaloyesr@eafit.edu.co | | Scrum Master |
+| Ana Sofía Angarita Barrios | asangaritb@eafit.edu.co | | UI Designer |
+| Estefania Ramirez Gómez | eramirezg2@eafit.edu.co | | QA |
+| Luis Miguel Mira Mejia | lmmiram@eafit.edu.co | | Developer |
 
 
 ***
