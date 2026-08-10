@@ -288,4 +288,11 @@ LINK : [MOCKUP INTERACTIVO](https://www.figma.com/make/Qbc0kAjPMiWhV6mZoB8KAB/Da
 No fue posible presentar el prototipo de diseño al product owner ya que este se encuentra en un viaje. No tenemos la potestad de decir si los diseños fueron aceptados o no. Para la próxima reunión con el product owner se espera presentarle los diseños y determinar cual sera el diseño definitivo
 
 
+# Ceremonias
+
+Nos reunimos en diferentes plataformas para planear la solucion de nuestro proyecto, dividiendonos en diferentes roles y tareas.
+
+<img width="1170" height="617" alt="image" src="https://github.com/user-attachments/assets/18a382d9-5dda-4ac2-a0d3-e87fa1b4bafa" />
+<img width="739" height="1600" alt="image" src="https://github.com/user-attachments/assets/c4ee7349-2587-467f-bc96-ebf25678c034" />
+<img width="739" height="1600" alt="image" src="https://github.com/user-attachments/assets/e6acc3e9-241f-4e65-b0af-62e67c0c995a" />
 
