@@ -22,7 +22,40 @@
 | **Descripción del Producto / Servicio** | rentamotosbc es una **aplicación web responsive** que automatiza de extremo a extremo el ciclo de cobro y control de flota de un negocio de leasing de motocicletas, apoyando directamente el servicio central del cliente (el arrendamiento de motos). Funcionalidades del MVP: registro y gestión de clientes/motos/contratos; cálculo automático de la cuota semanal (fija + multas/excedentes); notificaciones automáticas de cobro por WhatsApp; registro y verificación de pagos con actualización en tiempo real; integración con la plataforma de GPS (vía n8n) para encender/apagar la moto según el estado del pago, con flujo semiautomático de respaldo; módulo financiero de autoconsulta para empresa y cliente; gestión de excepciones (confirmación manual de pagos ambiguos, acuerdos de pago). Fuera del alcance del MVP: scoring de riesgo con IA, integración contable externa, pasarela de pagos automatizada, multiempresa y app móvil nativa. |
 | **Propuesta de Valor** | **Elimina el cálculo y cobro manual** (cuota automática + recordatorios automáticos — RF03, RF04). **Reduce el riesgo de mora y error humano** (verificación automática de pago, confirmación manual solo en casos ambiguos — RF05, RF06, RF11). **Control del vehículo sin depender de un operador 24/7** (integración GPS para encendido/apagado automático — RF07, RF08). **Transparencia y trazabilidad para ambas partes** (autoconsulta para el cliente + panel administrativo con reportes — RF09, RF10, RF12, RF13). En resumen: rentamotosbc convierte un proceso manual, lento y propenso a errores en un flujo automatizado de cobro y control de flota, sin sacrificar la intervención humana donde realmente se necesita. |
 
-| **Casos de prueba** |
+
+### Tabla de Casos de Prueba - Sprint 1:
+- A continuación se muestran los respectivos casos de prueba y las evidencias únicamente para cada una de las historias de usuario que fueron implementadas en este sprint 1 , sin embargo , se encuentran todas las HU con sus criterios de aceptación y casos de prueba en la página respectiva del backlog: https://github.com/users/OrianaVR/projects/5
+
+
+| HU | CP ID | Caso de Prueba | Resultado Esperado | Estado |
+| :--- | :--- | :--- | :--- | :---: |
+| **HU-01** Notificación de cobro | CP-HU01-01 | Ejecución del job automático de cobro para cuotas que vencen en ≤24 horas | Creación automática de la notificación de cobro en el sistema | ✅ Exitoso |
+| **HU-01** Notificación de cobro | CP-HU01-02 | Reejecución del job automático sobre cuotas que ya poseen notificación enviada | Prevención de duplicación manteniendo el conteo original | ✅ Exitoso |
+| **HU-06** Iniciar sesión seguro | CP-HU06-01 | Autenticación e inicio de sesión con credenciales válidas y cuenta activa | Redirección exitosa al panel según el rol y generación del token | ✅ Exitoso |
+| **HU-06** Iniciar sesión seguro | CP-HU06-02 | Intento de inicio de sesión ingresando una contraseña incorrecta | Denegación de acceso y despliegue del mensaje "Credenciales inválidas" | ✅ Exitoso |
+| **HU-07** Registrar clientes y asociar motos | CP-HU07-01 | Registro completo de datos únicos de cliente, vehículo y contrato por el administrador | Creación unificada de cliente, motocicleta y contrato en la base de datos | ✅ Exitoso |
+| **HU-07** Registrar clientes y asociar motos | CP-HU07-02 | Intento de registro utilizando una placa de vehículo que ya existe en el sistema | Rechazo inmediato de la operación retornando el error `PLATE_EXISTS` | ✅ Exitoso |
+| **HU-08** Gestionar roles y permisos | CP-HU08-01 | Petición a ruta administrativa autenticada mediante token con rol de administrador | Aprobación de la solicitud con respuesta exitosa `200 OK` | ✅ Exitoso |
+| **HU-08** Gestionar roles y permisos | CP-HU08-02 | Petición a la API de clientes autenticada mediante token con rol de cliente/rider | Bloqueo de la petición retornando estado `403` por falta de permisos | ✅ Exitoso |
+| **HU-09** Registrar cuota semanal | CP-HU09-01 | Registro de una nueva cuota semanal asignada a un contrato existente | Creación de la cuota en backend y actualización del saldo del contrato | ✅ Exitoso |
+| **HU-09** Registrar cuota semanal | CP-HU09-02 | Intento de registro duplicado para un número de cuota existente en el contrato | Rechazo de la transacción retornando la validación `FEE_EXISTS` | ✅ Exitoso |
+| **HU-12** Calcular total semanal | CP-HU12-01 | Invocar la calculadora del total del contrato enviando monto y cuotas válidas | Retorno del cálculo matemático consolidado exacto en la API | ✅ Exitoso |
+| **HU-12** Calcular total semanal | CP-HU12-02 | Invocar la calculadora enviando un monto igual a cero (`montoSemanal: 0`) | Rechazo de la solicitud devolviendo una respuesta con código `400` | ✅ Exitoso |
+| **HU-13** Registrar pago con comprobante | CP-HU13-01 | Registro de pago adjuntando un archivo de comprobante PDF en tamaño permitido | Confirmación de pago y almacenamiento del archivo adjunto en servidor | ✅ Exitoso |
+| **HU-13** Registrar pago con comprobante | CP-HU13-02 | Intento de subida de un comprobante que supera el tamaño máximo de 5MB | Rechazo automático de la carga notificando exceso de tamaño | ✅ Exitoso |
+| **HU-16** Registrar fecha y hora | CP-HU16-01 | Verificación de persistencia de marca de tiempo tras registrar un nuevo pago | Inclusión de la fecha y hora exacta con marca de tiempo ISO en el registro | ✅ Exitoso |
+| **HU-16** Registrar fecha y hora | CP-HU16-02 | Comprobación de la inmutabilidad de los registros de pagos almacenados | Ausencia total de rutas de edición (`PUT`/`PATCH`) en el servidor | ✅ Exitoso |
+| **HU-17** Apagado automático de motos | CP-HU17-01 | Ejecución del job automático de corte sobre contratos con mora ≥7 días | Envío del comando de apagado al GPS y generación de la alerta | ✅ Exitoso |
+| **HU-17** Apagado automático de motos | CP-HU17-02 | Reejecución del job automático sobre un vehículo que ya se encuentra apagado | Omisión de envío de comandos repetidos y no duplicación de alertas | ✅ Exitoso |
+| **HU-19** Control manual de moto | CP-HU19-01 | Envío del comando manual encender/apagar desde el panel de administración | Cambio inmediato del estado del vehículo reflejado visualmente en la UI | ✅ Exitoso |
+| **HU-19** Control manual de moto | CP-HU19-02 | Intento de envío de comando remoto hacia una moto que figura sin señal | Rechazo de la instrucción retornando el error `GPS_NO_SIGNAL` | ✅ Exitoso |
+| **HU-20** Alerta por fallo remoto | CP-HU20-01 | Consulta del módulo de desactivaciones tras la generación de alertas del sistema | Despliegue de la alerta en la lista indicando su nivel de urgencia | ✅ Exitoso |
+| **HU-20** Alerta por fallo remoto | CP-HU20-02 | Acción del administrador para marcar una alerta pendiente como atendida | Remoción de la alerta activa y actualización del estado en base de datos | ✅ Exitoso |
+| **HU-21** Consultar historial de pagos | CP-HU21-01 | Consulta de la sección de estado por parte de un cliente con pagos registrados | Despliegue de la lista histórica de transacciones en orden descendente | ✅ Exitoso |
+| **HU-21** Consultar historial de pagos | CP-HU21-02 | Consulta de la sección de estado por parte de un cliente nuevo sin pagos | Despliegue del mensaje amigable "Sin historial." en la interfaz | ✅ Exitoso |
+| **HU-22** Consultar próxima cuota | CP-HU22-01 | Consulta de la API del cliente para obtener la proyección de la cuota | Retorno de la respuesta JSON conteniendo el campo `proximaCuota` | ✅ Exitoso |
+| **HU-23** Consultar estado de cartera | CP-HU23-01 | Carga del panel principal de administración para revisión de métricas general | Visualización de las 4 tarjetas de KPIs (motos, mora, recaudos) | ✅ Exitoso |
+| **HU-23** Consultar estado de cartera | CP-HU23-02 | Filtrado dinámico de la tabla de cartera mediante el campo de búsqueda | Actualización inmediata en tiempo real de los resultados en la interfaz | ✅ Exitoso |
 
 ## Sección 4. Calidad del Software
 
