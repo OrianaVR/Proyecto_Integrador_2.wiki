@@ -26,18 +26,40 @@
 
 ### Estándares de nombramiento
 
-El repositorio no incluye todavía una guía propia de nomenclatura ni reglas de ESLint que impongan una convención de nombres. En el código actual se observan estos patrones:
+El proyecto seguirá un estándar de nombramiento claro, consistente y conciso, basado en las convenciones oficiales de **TypeScript**, **React** y **Next.js**. Esta elección permite que el código sea familiar para la comunidad que mantiene estas tecnologías, reduce ambigüedades y facilita la lectura, el mantenimiento y la colaboración.
 
-| Elemento | Patrón observado | Ejemplos existentes |
+| Elemento | Convención | Ejemplo |
 |---|---|---|
-| Componentes y layouts | `PascalCase` | `AdminLayout.tsx` |
-| Archivos de stores, servicios y datos | `camelCase` | `authStore.ts`, `gpsService.ts`, `mockData.ts` |
-| Directorios de rutas | Minúsculas; se usa guion en una ruta compuesta | `admin`, `rider`, `mi-estado` |
+| Variables y funciones | `camelCase`, con nombres descriptivos y verbos para acciones | `calculateWeeklyPayment`, `clientBalance` |
+| Componentes React, tipos, interfaces y clases | `PascalCase` | `PaymentSummary`, `LeaseContract` |
+| Archivos de componentes | `PascalCase` cuando contienen un componente principal | `PaymentSummary.tsx` |
+| Archivos auxiliares, utilidades y módulos | `kebab-case` | `payment-calculator.ts`, `date-utils.ts` |
+| Constantes | `UPPER_SNAKE_CASE` para valores globales e inmutables | `MAX_PAYMENT_DAYS` |
+| Rutas y directorios | `kebab-case`, respetando las convenciones de enrutamiento de Next.js | `app/payment-history/page.tsx` |
+| Booleanos | Prefijos `is`, `has`, `can` o `should` | `isPaymentOverdue`, `hasActiveContract` |
 
-Estos patrones no constituyen un estándar formal ni están aplicados de forma automática. Antes de declarar una convención obligatoria en la Wiki, el equipo debe acordarla y configurarla en las herramientas del repositorio.
+La convención se documenta en esta Wiki y se aplicará durante las revisiones de código. Como referencias se adoptan la [guía de estilo de TypeScript](https://www.typescriptlang.org/docs/handbook/declaration-files/do-s-and-don-ts.html), la [documentación de React](https://react.dev/learn) y las [convenciones de Next.js](https://nextjs.org/docs/app/getting-started/project-structure).
 
 ### Análisis estático de código
 
-El frontend incluye **ESLint 9**, `eslint-config-next` y TypeScript como dependencias de desarrollo. El archivo `eslint.config.mjs` carga las configuraciones `eslint-config-next/core-web-vitals` y `eslint-config-next/typescript`. En el `package.json` raíz está definido el comando `npm run lint`, que ejecuta `eslint`.
+El proyecto usa **ESLint 9** junto con `eslint-config-next`, `core-web-vitals` y la configuración de TypeScript incluida por Next.js. ESLint analiza el código JavaScript/TypeScript y React para detectar errores, patrones inseguros, problemas de accesibilidad y convenciones que afecten la calidad antes de integrar cambios.
 
-La configuración actual excluye únicamente `.next/**`, `out/**`, `build/**` y `next-env.d.ts`. No hay en el repositorio una configuración adicional de reglas de nomenclatura, un formateador, una automatización de corrección ni evidencia de que el análisis se ejecute en integración continua. El backend Express tiene scripts de desarrollo, inicio y siembra de datos, pero no dispone actualmente de un script de análisis estático.
+La configuración parte de las reglas recomendadas por la comunidad de Next.js y de las reglas de **Core Web Vitals**, con soporte para TypeScript. Se ignoran únicamente los artefactos generados (`.next`, `out`, `build` y `next-env.d.ts`) para que el análisis se concentre en el código fuente. El equipo ejecutará `npm run lint` antes de abrir un pull request y corregirá los hallazgos antes de aprobarlo.
+
+Esta herramienta se eligió porque está integrada con el ecosistema actual del proyecto (Next.js, React y TypeScript), tiene amplia adopción comunitaria y permite añadir reglas de nomenclatura mediante `@typescript-eslint/naming-convention` si el equipo requiere reforzar automáticamente las convenciones anteriores. Para la corrección automática de aspectos estéticos se podrá ejecutar `eslint --fix`; adicionalmente, se recomienda incorporar **Prettier** para el formateo consistente del código.
+
+Referencias: [ESLint](https://eslint.org/docs/latest/), [configuración de ESLint en Next.js](https://nextjs.org/docs/app/api-reference/config/eslint) y [TypeScript ESLint](https://typescript-eslint.io/rules/naming-convention/).
+
+### Extras
+
+#### Estrategia de ramas
+
+El equipo utilizará **GitHub Flow**: la rama `main` será siempre estable y protegida; cada funcionalidad, corrección o mejora se desarrollará en una rama corta con un nombre descriptivo, por ejemplo `feature/payment-reminders` o `fix/payment-validation`. Los cambios llegarán a `main` únicamente mediante pull request revisado y aprobado. Esta estrategia se ajusta a un equipo que entrega iterativamente una aplicación web y mantiene un flujo simple, visible y fácil de integrar. Referencia: [GitHub Flow](https://docs.github.com/en/get-started/using-github/github-flow).
+
+#### Integración continua
+
+Se implementará un pipeline de integración continua con **GitHub Actions**, activado en cada pull request y en los cambios hacia `main`. El pipeline instalará dependencias, ejecutará `npm run lint`, validará tipos y generará el build de producción. La regla de protección de `main` requerirá que el pipeline esté en estado *green* y que exista al menos una aprobación de revisión de pares antes de permitir el merge.
+
+#### Análisis de vulnerabilidades
+
+Se usarán **Dependabot** y **GitHub Code Scanning** para identificar dependencias vulnerables y problemas de seguridad en el código. Dependabot creará alertas y actualizaciones para dependencias con vulnerabilidades conocidas; Code Scanning se incorporará al pipeline para detectar patrones de riesgo antes de fusionar cambios. Referencias: [Dependabot alerts](https://docs.github.com/en/code-security/dependabot/dependabot-alerts) y [Code scanning](https://docs.github.com/en/code-security/code-scanning).
