@@ -77,17 +77,17 @@
 ---
 
 #### 🔹 CP-HU06-02: Bloqueo por credenciales inválidas
-![CP-HU06-02](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+![CP-HU06-02](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%202.jpg)
 
 ---
 
 #### 🔹 CP-HU07-01: Registro completo de cliente y motocicleta
-![CP-HU07-01](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+![CP-HU07-01](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%203.jpg)
 
 ---
 
 #### 🔹 CP-HU07-02: Rechazo de placa duplicada
-![CP-HU07-02](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+![CP-HU07-02](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%204.jpg)
 
 ---
 
@@ -152,12 +152,12 @@
 ---
 
 #### 🔹 CP-HU19-01: Control manual de encendido/apagado en interfaz
-![CP-HU19-01](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
-
+![CP-HU19-01](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%205.2.jpg)
+(https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%205.1.jpg)
 ---
 
 #### 🔹 CP-HU19-02: Control de error por falta de señal GPS
-![CP-HU19-02](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+![CP-HU19-02](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%206%20.png)
 
 ---
 
