@@ -57,6 +57,143 @@
 | **HU-23** Consultar estado de cartera | CP-HU23-01 | Carga del panel principal de administración para revisión de métricas general | Visualización de las 4 tarjetas de KPIs (motos, mora, recaudos) | ✅ Exitoso |
 | **HU-23** Consultar estado de cartera | CP-HU23-02 | Filtrado dinámico de la tabla de cartera mediante el campo de búsqueda | Actualización inmediata en tiempo real de los resultados en la interfaz | ✅ Exitoso |
 
+---
+
+### 📸 Evidencias de Ejecución de Pruebas (Sprint 1)
+
+#### 🔹 CP-HU01-01: Notificación automática de cobro
+![CP-HU01-01](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+
+---
+
+#### 🔹 CP-HU01-02: Control de notificaciones duplicadas
+![CP-HU01-02](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+
+---
+
+#### 🔹 CP-HU06-01: Autenticación e inicio de sesión exitoso
+![CP-HU06-01](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+
+---
+
+#### 🔹 CP-HU06-02: Bloqueo por credenciales inválidas
+![CP-HU06-02](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+
+---
+
+#### 🔹 CP-HU07-01: Registro completo de cliente y motocicleta
+![CP-HU07-01](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+
+---
+
+#### 🔹 CP-HU07-02: Rechazo de placa duplicada
+![CP-HU07-02](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+
+---
+
+#### 🔹 CP-HU08-01: Verificación de permisos de administrador
+![CP-HU08-01](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+
+---
+
+#### 🔹 CP-HU08-02: Bloqueo de acceso no autorizado (403 Forbidden)
+![CP-HU08-02](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+
+---
+
+#### 🔹 CP-HU09-01: Registro de cuota semanal fija
+![CP-HU09-01](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+
+---
+
+#### 🔹 CP-HU09-02: Validación de cuota duplicada
+![CP-HU09-02](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+
+---
+
+#### 🔹 CP-HU12-01: Cálculo automático de total semanal
+![CP-HU12-01](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+
+---
+
+#### 🔹 CP-HU12-02: Rechazo de cálculo con valor cero
+![CP-HU12-02](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+
+---
+
+#### 🔹 CP-HU13-01: Registro de pago con comprobante válido
+![CP-HU13-01](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+
+---
+
+#### 🔹 CP-HU13-02: Rechazo por archivo de peso excesivo (>5MB)
+![CP-HU13-02](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+
+---
+
+#### 🔹 CP-HU16-01: Auditoría y marca de tiempo ISO en pagos
+![CP-HU16-01](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+
+---
+
+#### 🔹 CP-HU16-02: Comprobación de inmutabilidad de pagos
+![CP-HU16-02](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+
+---
+
+#### 🔹 CP-HU17-01: Apagado automático de motocicleta por mora
+![CP-HU17-01](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+
+---
+
+#### 🔹 CP-HU17-02: Prevención de envío duplicado de apagado
+![CP-HU17-02](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+
+---
+
+#### 🔹 CP-HU19-01: Control manual de encendido/apagado en interfaz
+![CP-HU19-01](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+
+---
+
+#### 🔹 CP-HU19-02: Control de error por falta de señal GPS
+![CP-HU19-02](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+
+---
+
+#### 🔹 CP-HU20-01: Despliegue de alertas de control remoto
+![CP-HU20-01](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+
+---
+
+#### 🔹 CP-HU20-02: Gestión y remoción de alertas por el administrador
+![CP-HU20-02](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+
+---
+
+#### 🔹 CP-HU21-01: Consulta de historial de pagos del cliente
+![CP-HU21-01](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+
+---
+
+#### 🔹 CP-HU21-02: Despliegue de estado sin historial
+![CP-HU21-02](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+
+---
+
+#### 🔹 CP-HU22-01: Proyección de próxima cuota en API
+![CP-HU22-01](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+
+---
+
+#### 🔹 CP-HU23-01: Dashboard de estado de cartera
+![CP-HU23-01](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+
+---
+
+#### 🔹 CP-HU23-02: Filtro dinámico en tiempo real
+![CP-HU23-02](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+
 ## Sección 4. Calidad del Software
 
 ### Estándares de nombramiento
