@@ -142,7 +142,7 @@
 ---
 
 #### 🔹 CP-HU17-01: Apagado automático de motocicleta por mora
-![CP-HU17-01](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+![CP-HU17-01](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%207%20.png)
 
 ---
 
@@ -153,7 +153,7 @@
 
 #### 🔹 CP-HU19-01: Control manual de encendido/apagado en interfaz
 ![CP-HU19-01](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%205.2.jpg)
-(https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%205.1.jpg)
+
 ---
 
 #### 🔹 CP-HU19-02: Control de error por falta de señal GPS
@@ -162,22 +162,22 @@
 ---
 
 #### 🔹 CP-HU20-01: Despliegue de alertas de control remoto
-![CP-HU20-01](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+![CP-HU20-01](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%208.png)
 
 ---
 
 #### 🔹 CP-HU20-02: Gestión y remoción de alertas por el administrador
-![CP-HU20-02](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+![CP-HU20-02](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%209.png)
 
 ---
 
 #### 🔹 CP-HU21-01: Consulta de historial de pagos del cliente
-![CP-HU21-01](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+![CP-HU21-01](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%2010.png)
 
 ---
 
 #### 🔹 CP-HU21-02: Despliegue de estado sin historial
-![CP-HU21-02](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+![CP-HU21-02](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%2011.png)
 
 ---
 
