@@ -59,7 +59,7 @@
 
 ---
 
-### 📸 Evidencias de Ejecución de Pruebas (Sprint 1)
+### Evidencias de Ejecución de Pruebas (Sprint 1)
 
 #### 🔹 CP-HU01-01: Notificación automática de cobro
 ![CP-HU01-01](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
