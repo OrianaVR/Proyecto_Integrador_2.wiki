@@ -72,7 +72,7 @@
 ---
 
 #### 🔹 CP-HU06-01: Autenticación e inicio de sesión exitoso
-![CP-HU06-01](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+![CP-HU06-01](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%201.png)
 
 ---
 
