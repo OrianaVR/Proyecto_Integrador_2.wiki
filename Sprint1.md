@@ -347,3 +347,8 @@ Se implementará un pipeline de integración continua con **GitHub Actions**, ac
 #### Análisis de vulnerabilidades
 
 Se usarán **Dependabot** y **GitHub Code Scanning** para identificar dependencias vulnerables y problemas de seguridad en el código. Dependabot creará alertas y actualizaciones para dependencias con vulnerabilidades conocidas; Code Scanning se incorporará al pipeline para detectar patrones de riesgo antes de fusionar cambios. Referencias: [Dependabot alerts](https://docs.github.com/en/code-security/dependabot/dependabot-alerts) y [Code scanning](https://docs.github.com/en/code-security/code-scanning).
+
+---
+#### SUSTENTACIÓN DEL SPRINT:
+https://youtu.be/B-ggJx2EEUE
+
