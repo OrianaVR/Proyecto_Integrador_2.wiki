@@ -147,7 +147,7 @@
 ---
 
 #### CP-HU17-02: Prevención de envío duplicado de apagado
-![CP-HU17-02](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+![CP-HU17-02](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%2026.png)
 
 ---
 
@@ -193,6 +193,118 @@
 
 #### CP-HU23-02: Filtro dinámico en tiempo real
 ![CP-HU23-02](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%2013.png)
+
+
+# Reporte de Errores (Bugs) — Sprint 1
+
+| ID Bug | HU Relacionada | CP Relacionado | Título | Severidad | Estado |
+|---|---|---|---|---|---|
+| BUG-001 | HU-09 (#21) | CP-HU09-02 | `POST /api/cuotas` no valida montos negativos | Media | Abierto |
+| BUG-002 | HU-13 (#25) | CP-HU13-02 | `POST /api/pagos` no valida el tipo de archivo del comprobante | Media | Abierto |
+| BUG-003 | HU-07 (#19) | — | No se valida duplicidad del dispositivo GPS al registrar cliente | Baja | Abierto |
+| BUG-004 | HU-07 (#19) | CP-HU07-02 | Errores de duplicado devuelven HTTP 500 con mensaje interno en inglés | Baja | Abierto |
+| BUG-005 | HU-07 (#19) | — | Los documentos del wizard (Paso 3) no se envían al backend | Media | Abierto |
+| BUG-006 | HU-17 (#29) / HU-20 (#32) | CP-HU19-02 | El job de apagado automático sobrescribe el estado "sin_señal" a "apagado" | Baja-Media | Abierto |
+| BUG-007 | HU-07 (#19) / HU-21 (#33) | CP-HU21-02 | Cliente recién registrado muestra ficha incompleta (sin score inicial) | Media | Abierto |
+
+---
+
+## BUG-001 — `POST /api/cuotas` no valida montos negativos
+
+**HU relacionada:** HU-09 (#21)
+**CP relacionado:** CP-HU09-02
+**Severidad:** Media
+
+**Pasos para reproducir:**
+1. `POST http://localhost:3001/api/cuotas`
+2. Body: `{ "contratoId": "ct1", "numeroCuota": 101, "monto": -50000, "fechaVencimiento": "2026-09-12" }`
+
+**Resultado actual:** El sistema acepta el monto negativo y crea la cuota (200 OK).
+**Resultado esperado:** Debe rechazar el monto con un error 400.
+
+---
+
+## BUG-002 — `POST /api/pagos` no valida el tipo de archivo del comprobante
+
+**HU relacionada:** HU-13 (#25)
+**CP relacionado:** CP-HU13-02
+**Severidad:** Media
+
+**Pasos para reproducir:**
+1. `POST http://localhost:3001/api/pagos` (form-data)
+2. Adjuntar un archivo `.txt` en el campo `comprobante`
+
+**Resultado actual:** El sistema acepta el archivo sin validar su formato.
+**Resultado esperado:** Debe rechazar formatos distintos a PDF/JPG/PNG.
+
+---
+
+## BUG-003 — No se valida duplicidad del dispositivo GPS al registrar cliente
+
+**HU relacionada:** HU-07 (#19)
+**Severidad:** Baja
+
+**Descripción:** `POST /api/clientes` valida email, documentoId y placa duplicados, pero no el campo `dispositivoGPS`. Dos motos podrían terminar con el mismo GPS asignado.
+
+**Resultado esperado:** Debe rechazarse si el `dispositivoGPS` ya está asignado a otro cliente activo.
+
+---
+
+## BUG-004 — Errores de duplicado devuelven HTTP 500 con mensaje interno en inglés
+
+**HU relacionada:** HU-07 (#19)
+**CP relacionado:** CP-HU07-02
+**Severidad:** Baja
+
+**Pasos para reproducir:**
+1. `POST http://localhost:3001/api/clientes` con una placa ya existente (ej. `ABC123`)
+
+**Resultado actual:** Responde 500 con `error: "PLATE_EXISTS"`.
+**Resultado esperado:** Debe responder 400/409 con un mensaje amigable en español.
+
+---
+
+## BUG-005 — Los documentos del wizard (Paso 3) no se envían al backend
+
+**HU relacionada:** HU-07 (#19)
+**Severidad:** Media
+
+**Pasos para reproducir:**
+1. Registrar un cliente subiendo archivos en el Paso 3 "Documentos"
+2. Guardar
+
+**Resultado actual:** El cliente se registra bien, pero los archivos subidos se pierden silenciosamente.
+**Resultado esperado:** Los documentos deben guardarse asociados al cliente, o la pantalla no debería sugerir que se están guardando.
+
+---
+
+## BUG-006 — El job de apagado automático sobrescribe el estado "sin_señal" a "apagado"
+
+**HU relacionada:** HU-17 (#29) / HU-20 (#32)
+**CP relacionado:** CP-HU19-02
+**Severidad:** Baja-Media
+
+**Descripción:** `autoShutdownMotos()` apaga cualquier moto en mora que no esté ya "apagado", incluyendo las que están en "sin_señal", perdiendo esa distinción de estado.
+
+**Resultado esperado:** Una moto sin señal no debería recibir (ni simular recibir) comandos de apagado remoto.
+
+---
+
+## BUG-007 — Cliente recién registrado muestra ficha incompleta (sin score inicial)
+
+**HU relacionada:** HU-07 (#19) / HU-21 (#33)
+**CP relacionado:** CP-HU21-02
+**Severidad:** Media
+
+**Pasos para reproducir:**
+1. Registrar un cliente nuevo vía el wizard
+2. Ver su ficha en `/admin/clientes/[id]`
+
+**Resultado actual:** La ficha se muestra incompleta/con datos faltantes.
+**Resultado esperado:** Debe crearse un registro de score inicial para que la ficha cargue completa.
+
+
+
 
 ## Sección 4. Calidad del Software
 
