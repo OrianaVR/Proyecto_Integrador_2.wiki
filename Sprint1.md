@@ -62,12 +62,12 @@
 ### Evidencias de Ejecución de Pruebas (Sprint 1)
 
 #### 🔹 CP-HU01-01: Notificación automática de cobro
-![CP-HU01-01](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+![CP-HU01-01](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%2015.png)
 
 ---
 
 #### 🔹 CP-HU01-02: Control de notificaciones duplicadas
-![CP-HU01-02](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+![CP-HU01-02](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%2016.png)
 
 ---
 
@@ -102,42 +102,42 @@
 ---
 
 #### 🔹 CP-HU09-01: Registro de cuota semanal fija
-![CP-HU09-01](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+![CP-HU09-01](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%2014.png)
 
 ---
 
 #### 🔹 CP-HU09-02: Validación de cuota duplicada
-![CP-HU09-02](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+![CP-HU09-02](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%2017.png)
 
 ---
 
 #### 🔹 CP-HU12-01: Cálculo automático de total semanal
-![CP-HU12-01](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+![CP-HU12-01](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%2018.png)
 
 ---
 
 #### 🔹 CP-HU12-02: Rechazo de cálculo con valor cero
-![CP-HU12-02](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+![CP-HU12-02](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%2019.png)
 
 ---
 
 #### 🔹 CP-HU13-01: Registro de pago con comprobante válido
-![CP-HU13-01](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+![CP-HU13-01](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%2020.png)
 
 ---
 
 #### 🔹 CP-HU13-02: Rechazo por archivo de peso excesivo (>5MB)
-![CP-HU13-02](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+![CP-HU13-02](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%2021.png)
 
 ---
 
 #### 🔹 CP-HU16-01: Auditoría y marca de tiempo ISO en pagos
-![CP-HU16-01](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+![CP-HU16-01](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%2020.png)
 
 ---
 
 #### 🔹 CP-HU16-02: Comprobación de inmutabilidad de pagos
-![CP-HU16-02](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+![CP-HU16-02](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%2022.png)
 
 ---
 
@@ -187,12 +187,12 @@
 ---
 
 #### 🔹 CP-HU23-01: Dashboard de estado de cartera
-![CP-HU23-01](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+![CP-HU23-01](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%2012.png)
 
 ---
 
 #### 🔹 CP-HU23-02: Filtro dinámico en tiempo real
-![CP-HU23-02](https://raw.githubusercontent.com/TU_USUARIO/Proyecto_Integrador_2/main/docs/img/NOMBRE_FOTO.png)
+![CP-HU23-02](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Imagen%2013.png)
 
 ## Sección 4. Calidad del Software
 
