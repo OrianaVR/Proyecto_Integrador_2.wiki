@@ -55,7 +55,7 @@ Se realizará durante la sustentación del Sprint 2 junto con el profesor pero a
 
 | ¿Qué salió bien? | ¿Qué salió mal? | ¿Qué vamos a mejorar en el Sprint 3? |
 |---|---|---|
-| Se auditó el código contra el backlog y se corrigieron 8 bugs del Sprint 1 con su Pull Request. | No se hicieron ceremonias sincrónicas, y la documentación del Sprint 1 reportaba como terminadas HU que estaban incompletas. | Hacer la Sprint Planning el primer día del sprint, dailies asincrónicas fijas por WhatsApp y validar contra el código antes de marcar una HU como terminada. |
+| Se auditó el código contra el backlog y se corrigieron 8 bugs del Sprint 1 con su Pull Request. | La documentación del Sprint 1 reportaba como terminadas HU que estaban incompletas. | Hacer la Sprint Planning el primer día del sprint, dailies asincrónicas fijas por WhatsApp y validar contra el código antes de marcar una HU como terminada. |
 
 ---
 
