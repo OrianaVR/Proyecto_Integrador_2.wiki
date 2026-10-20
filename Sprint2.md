@@ -4,7 +4,15 @@
 
 #### 1.1.1 Cumplimiento funcional
 
+##### 1.1.1.1 Historias de usuario implementadas
+
+##### 1.1.1.2 Evidencias de funcionamiento
+
 #### 1.1.2 Gestión técnica del desarrollo
+
+##### 1.1.2.1 Uso de Git (ramas y pull requests)
+
+##### 1.1.2.2 Repositorio del MVP
 
 ---
 
@@ -14,9 +22,21 @@
 
 ## 3. Backlog
 
+### 3.1 Link al backlog
+
+### 3.2 Cierre del Sprint
+
 ---
 
 ## 4. Evidencias de las ceremonias
+
+### 4.1 Sprint Planning
+
+### 4.2 Dailies
+
+### 4.3 Sprint Review
+
+### 4.4 Sprint Retrospective
 
 ---
 
@@ -81,6 +101,10 @@
 
 ## 6. Casos de Prueba Sprint 2
 
+### 6.1 Tabla de casos de prueba
+
+### 6.2 Evidencias de ejecución
+
 ---
 
 ## 7. Pruebas Automáticas de Software
@@ -107,18 +131,14 @@
 
 ### 8.2 Hipótesis y Preguntas
 
+#### 8.2.1 Hipótesis
+
+#### 8.2.2 Preguntas de investigación
+
+#### 8.2.3 Criterios de evaluación
+
 ---
 
 ## 9. Sustentación
 
-### 9.1 Para el cliente
-
-### 9.2 Para el profesor
-
-#### 9.2.1 Desarrollo de Código
-
-#### 9.2.2 Caso de Negocio
-
-#### 9.2.3 Protocolo Pruebas de Usabilidad
-
-#### 9.2.4 Pruebas Automáticas de Software
+### 9.1 Link de la presentación
