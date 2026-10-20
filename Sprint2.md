@@ -1,5 +1,3 @@
-# Sprint 2
-
 ## 1. Producto Software
 
 ### 1.1 Desarrollo Sprint 2
