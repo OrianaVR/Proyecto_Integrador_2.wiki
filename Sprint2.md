@@ -30,13 +30,32 @@
 
 ## 4. Evidencias de las ceremonias
 
+Durante el Sprint 2 el equipo logró realizar algunas ceremonias de forma sincrónica y otras de forma asincrónica.
+La coordinación se hizo principalmente de forma asincrónica por el grupo de WhatsApp y a través del tablero de GitHub Projects. A continuación se presenta la evidencia disponible.
+
 ### 4.1 Sprint Planning
+
+La planeación se hizo de forma asincrónica: se revisó el estado real del backlog contra el código, se cerró el Sprint 1 en la herramienta y se definieron como prioridad del Sprint 2 las HU que quedaron incompletas y los bugs reportados. Y también se hizo la división de responsabilidades de forma equitativa para cada uno de los miembros del equipo de trabajo.
+
+![Coordinación del sprint](LINK_CAPTURA_WHATSAPP)
+![Tablero del Sprint 2](LINK_CAPTURA_TABLERO)
 
 ### 4.2 Dailies
 
+El seguimiento se hizo por WhatsApp y por el tablero de GitHub Projects.
+No se trabajaba o se hablaba diariamente del proyecto , pero si alguno iba realizando algún aporte, algún cambio o se le ocurría algo para mejorar, se avisaba por el grupo para que los demás integrantes del equipo pudieran hacer git pull y trabajar encima de la última versión del proyecto.
+
+![Seguimiento](LINK_CAPTURA_WHATSAPP)
+
 ### 4.3 Sprint Review
 
+Se realizará durante la sustentación del Sprint 2 junto con el profesor pero antes de esta reunión de sustentación se realizó una reunión por videollamada de whatsapp para evaluar que ya todo el proyecto funcionaba de manera correcta.
+
 ### 4.4 Sprint Retrospective
+
+| ¿Qué salió bien? | ¿Qué salió mal? | ¿Qué vamos a mejorar en el Sprint 3? |
+|---|---|---|
+| Se auditó el código contra el backlog y se corrigieron 8 bugs del Sprint 1 con su Pull Request. | No se hicieron ceremonias sincrónicas, y la documentación del Sprint 1 reportaba como terminadas HU que estaban incompletas. | Hacer la Sprint Planning el primer día del sprint, dailies asincrónicas fijas por WhatsApp y validar contra el código antes de marcar una HU como terminada. |
 
 ---
 
