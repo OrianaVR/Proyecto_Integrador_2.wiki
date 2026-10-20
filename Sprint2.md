@@ -129,6 +129,32 @@
 
 ### 8.1 Tareas
 
+Cada tarea se presenta al participante como un escenario realista, sin mencionar nombres de botones ni menús, y representa un objetivo real del proceso de cobro y control que hoy se hace de forma manual.
+
+#### Tareas — Administrador
+
+| ID | Escenario (lo que se le lee al participante) | Objetivo real del usuario | Criterio de éxito | Tiempo máx. |
+|---|---|---|---|---|
+| TA-01 | "Usted acaba de llegar a la oficina. Entre a la plataforma con el usuario y la contraseña que le damos." | Acceder a su herramienta de trabajo. | Llega al Dashboard. | 1 min |
+| TA-02 | "Su jefe le pregunta cuántos clientes están en mora hoy. Encuentre ese dato." | Conocer el estado de la cartera. | Dice el número correcto. | 1 min |
+| TA-03 | "Llegó un nuevo rider, Andrés Martínez, que va a trabajar con Rappi. Ya firmó el contrato y se lleva una Honda CB190R placa XYZ987. Regístrelo en el sistema con los datos de esta hoja." | Registrar un cliente con su moto y su contrato. | El cliente queda creado y aparece el mensaje de registro exitoso. | 5 min |
+| TA-04 | "Busque al cliente con placa ABC123 y dígame cuánto le falta por pagar de su contrato." | Consultar la situación de un cliente puntual. | Dice el saldo pendiente correcto. | 2 min |
+| TA-05 | "El rider de la moto ABC123 lleva 8 días sin pagar. Apague su moto." | Bloquear el vehículo por mora. | La moto queda apagada. | 2 min |
+| TA-06 | "Ese mismo rider acaba de pagar. Vuelva a encender su moto." | Desbloquear el vehículo tras el pago. | La moto queda activa. | 1 min |
+| TA-07 | "Revise si hay motos programadas para apagarse hoy y cuánto tiempo falta para la próxima." | Anticiparse a los cortes del día de cobro. | Dice la moto y el tiempo restante correctos. | 2 min |
+| TA-08 | "Necesita saber cuánto se recaudó este mes para presentárselo al dueño. Encuentre esa información." *(solo si HU-24 queda lista en el Sprint 2)* | Reportar los resultados del negocio. | Dice el valor correcto del recaudo. | 3 min |
+
+#### Tareas — Rider
+
+| ID | Escenario (lo que se le lee al participante) | Objetivo real del usuario | Criterio de éxito | Tiempo máx. |
+|---|---|---|---|---|
+| TR-01 | "Entre a la plataforma desde su celular con el usuario y la contraseña que le damos." | Acceder a su estado de cuenta. | Llega a "Mi Leasing". | 1 min |
+| TR-02 | "Es martes. Quiere saber cuánto tiene que pagar mañana. Encuéntrelo." | Saber cuánto pagar en la semana. | Dice el valor correcto de la cuota. | 1 min |
+| TR-03 | "Le están cobrando más de lo normal. Averigüe por qué." *(solo si HU-02 queda lista en el Sprint 2)* | Entender los cargos adicionales. | Identifica la multa o el excedente. | 2 min |
+| TR-04 | "Quiere confirmar que su pago de la semana pasada sí quedó registrado." | Verificar que su pago fue recibido. | Encuentra el último pago con su fecha. | 1 min |
+| TR-05 | "Quiere saber cuántas cuotas lleva pagadas y cuánto le falta para que la moto sea suya." | Conocer su avance en el contrato. | Dice las cuotas pagadas y el saldo pendiente. | 2 min |
+| TR-06 | "Su moto no prende y no sabe si es porque está atrasado. Revise en la plataforma si su moto está bloqueada." | Saber por qué su moto no enciende. | Identifica el estado del GPS (ON/OFF). | 1 min |
+
 ### 8.2 Hipótesis y Preguntas
 
 #### 8.2.1 Hipótesis
