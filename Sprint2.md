@@ -233,6 +233,8 @@ R: Responsible (ejecuta) · A: Accountable (responde por el resultado, uno por a
 
 ## 7. Casos de Prueba Sprint 2
 
+La estrategia, matriz de trazabilidad, resultados y guion de la demostración técnica se encuentran en la página **[Pruebas Automáticas Sprint 2](Pruebas-Automaticas-Sprint-2)**.
+
 ### 7.1 Tabla de casos de prueba
 
 ### 7.2 Evidencias de ejecución
@@ -240,6 +242,8 @@ R: Responsible (ejecuta) · A: Accountable (responde por el resultado, uno por a
 ---
 
 ## 8. Pruebas Automáticas de Software
+
+Documentación completa: **[Pruebas Automáticas y Calidad de Código — Sprint 2](Pruebas-Automaticas-Sprint-2)**.
 
 ### 8.1 Estrategia de pruebas
 
