@@ -49,7 +49,7 @@ No se trabajaba o se hablaba diariamente del proyecto , pero si alguno iba reali
 
 Se realizará durante la sustentación del Sprint 2 por medio de un video pero antes de esta sustentación se realizó una reunión por videollamada de whatsapp para evaluar que ya todo el proyecto funcionaba de manera correcta.
 
-(https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/959F78F9-6E57-4120-8C8A-2BA6FC26180C_63BAD3B1-354C-4E1B-A7C7-B676C6F0AF37.JPG)
+![Revisión del sprint](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/959F78F9-6E57-4120-8C8A-2BA6FC26180C_63BAD3B1-354C-4E1B-A7C7-B676C6F0AF37.JPG)
 
 ### 4.4 Sprint Retrospective
 
