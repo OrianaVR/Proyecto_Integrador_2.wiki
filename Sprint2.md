@@ -37,7 +37,7 @@ La coordinación se hizo principalmente de forma asincrónica por el grupo de Wh
 
 La planeación se hizo de forma asincrónica: se revisó el estado real del backlog contra el código, se cerró el Sprint 1 en la herramienta y se definieron como prioridad del Sprint 2 las HU que quedaron incompletas y los bugs reportados. Y también se hizo la división de responsabilidades de forma equitativa para cada uno de los miembros del equipo de trabajo.
 
-![Coordinación del sprint](LINK_CAPTURA_WHATSAPP)
+![Coordinación del sprint](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/processed-93A69313-4355-4E26-A6B3-632A09D5EDC6.jpeg)
 ![Tablero del Sprint 2](LINK_CAPTURA_TABLERO)
 
 ### 4.2 Dailies
@@ -45,11 +45,11 @@ La planeación se hizo de forma asincrónica: se revisó el estado real del back
 El seguimiento se hizo por WhatsApp y por el tablero de GitHub Projects.
 No se trabajaba o se hablaba diariamente del proyecto , pero si alguno iba realizando algún aporte, algún cambio o se le ocurría algo para mejorar, se avisaba por el grupo para que los demás integrantes del equipo pudieran hacer git pull y trabajar encima de la última versión del proyecto.
 
-![Seguimiento](LINK_CAPTURA_WHATSAPP)
-
 ### 4.3 Sprint Review
 
-Se realizará durante la sustentación del Sprint 2 junto con el profesor pero antes de esta reunión de sustentación se realizó una reunión por videollamada de whatsapp para evaluar que ya todo el proyecto funcionaba de manera correcta.
+Se realizará durante la sustentación del Sprint 2 por medio de un video pero antes de esta sustentación se realizó una reunión por videollamada de whatsapp para evaluar que ya todo el proyecto funcionaba de manera correcta.
+
+https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/959F78F9-6E57-4120-8C8A-2BA6FC26180C_63BAD3B1-354C-4E1B-A7C7-B676C6F0AF37.JPG
 
 ### 4.4 Sprint Retrospective
 
