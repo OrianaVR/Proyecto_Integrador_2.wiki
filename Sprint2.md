@@ -24,7 +24,18 @@
 
 ### 3.1 Link al backlog
 
+[Backlog del proyecto](https://github.com/users/OrianaVR/projects/5)
+
 ### 3.2 Cierre del Sprint
+
+![Backlog Sprint 2 - parte 1](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Backlog%201.png?raw=true)
+![Backlog Sprint 2 - parte 2](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Backlog%202.png?raw=true)
+![Backlog Sprint 2 - parte 3](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Backlog%203.png?raw=true)
+
+
+**Completado en el Sprint 2:** HU-01, HU-02, HU-05, HU-07, HU-08, HU-09, HU-12, HU-13, HU-16, HU-22 y HU-24, y la corrección de BUG-001, 002, 003, 004, 005, 006, 007, 008, 009, 010 y 011.
+
+**Pasa al Sprint 3:** HU-03, HU-04, HU-10, HU-11, HU-14, HU-15, HU-18 y HU-20.
 
 ---
 
