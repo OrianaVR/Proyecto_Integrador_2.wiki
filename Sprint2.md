@@ -49,7 +49,7 @@ La coordinación se hizo principalmente de forma asincrónica por el grupo de Wh
 La planeación se hizo de forma asincrónica: se revisó el estado real del backlog contra el código, se cerró el Sprint 1 en la herramienta y se definieron como prioridad del Sprint 2 las HU que quedaron incompletas y los bugs reportados. Y también se hizo la división de responsabilidades de forma equitativa para cada uno de los miembros del equipo de trabajo.
 
 ![Coordinación del sprint](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/processed-93A69313-4355-4E26-A6B3-632A09D5EDC6.jpeg)
-![Tablero del Sprint 2](LINK_CAPTURA_TABLERO)
+![Tablero del Sprint 2](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Backlog%20general%20.png)
 
 ### 4.2 Dailies
 
