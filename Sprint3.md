@@ -115,7 +115,6 @@ Para ejecutarlas: `npm run quality` en la raíz, o `npm test` dentro de `backend
 #### Análisis
 #### Conclusión
 
-## Backlog al día
 
 ## Evidencias de las ceremonias
 
