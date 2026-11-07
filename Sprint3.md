@@ -92,7 +92,7 @@ Para ejecutarlas: `npm run quality` en la raíz, o `npm test` dentro de `backend
 
 [Backlog del proyecto](https://github.com/users/OrianaVR/projects/5)
 
-![Backlog Sprint 3](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/Backlog%20Sprint%203.png?raw=true)
+![Backlog Sprint 3](https://github.com/OrianaVR/Proyecto_Integrador_2/blob/main/docs/img/IMAGEN_BACKLOG.png)
 
 **Completado en el Sprint 3:** HU-03, HU-04, HU-10, HU-11, HU-14, HU-15, HU-18 y HU-20. Con esto quedan terminadas todas las historias del backlog del MVP.
 
