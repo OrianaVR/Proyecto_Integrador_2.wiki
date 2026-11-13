@@ -196,7 +196,7 @@ Datos de cada participante (una fila por persona):
 Evidencias de las sesiones:
  
 <img width="1000" height="500" alt="WhatsApp Image 2026-11-13 at 1 37 46 AM" src="https://github.com/user-attachments/assets/80489dc3-2181-4dc9-bf6c-58fcfca5b0e8" />
-<img width="100" height="500" alt="WhatsApp Image 2026-11-13 at 1 37 08 AM (3)" src="https://github.com/user-attachments/assets/22cb1d3c-a082-4678-83f7-8aefc65ee5f5" />
+<img width="1000" height="500" alt="WhatsApp Image 2026-11-13 at 1 37 08 AM (3)" src="https://github.com/user-attachments/assets/22cb1d3c-a082-4678-83f7-8aefc65ee5f5" />
 <img width="1000" height="500" alt="WhatsApp Image 2026-11-13 at 1 37 08 AM (3)" src="https://github.com/user-attachments/assets/9ad9c063-d2de-4bfc-b927-daae1605fd95" />
 <img width="1000" height="500" alt="WhatsApp Image 2026-11-13 at 1 37 07 AM" src="https://github.com/user-attachments/assets/8ce2802b-4d97-4a38-bc11-0cd30e9539a1" />
 <img width="1000" height="500" alt="WhatsApp Image 2026-11-13 at 1 37 08 AM (1)" src="https://github.com/user-attachments/assets/430c9c08-87c4-43c2-ae2b-0cd675a6f387" />
