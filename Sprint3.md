@@ -201,7 +201,8 @@ Evidencias de las sesiones:
 <img width="1000" height="500" alt="WhatsApp Image 2026-11-13 at 1 37 08 AM (1)" src="https://github.com/user-attachments/assets/430c9c08-87c4-43c2-ae2b-0cd675a6f387" />
 <img width="1000" height="500" alt="WhatsApp Image 2026-11-13 at 1 37 08 AM (2)" src="https://github.com/user-attachments/assets/dbd4ccfa-0225-4b5e-acee-d36fd1277726" />
 <img width="1000" height="500" alt="WhatsApp Image 2026-11-13 at 1 37 08 AM" src="https://github.com/user-attachments/assets/b34ef52e-b65b-4aef-a2af-82699e025905" />
-<img width="1000" height="500" alt="WhatsApp Image 2026-11-13 at 1 37 08 AM (3)" src="https://github.com/user-attachments/assets/85d24f18-8f32-4c3d-8ea1-18a628aa0f59" />
+<img width="1000" height="500" alt="WhatsApp Image 2026-11-13 at 1 39 44 AM" src="https://github.com/user-attachments/assets/66fcd2d1-1b98-42d3-8bd0-ebc5926b9ef0" />
+
 
 
 
