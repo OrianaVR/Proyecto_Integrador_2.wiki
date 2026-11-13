@@ -97,36 +97,150 @@ Para ejecutarlas: `npm run quality` en la raíz, o `npm test` dentro de `backend
 **Completado en el Sprint 3:** HU-03, HU-04, HU-10, HU-11, HU-14, HU-15, HU-18 y HU-20. Con esto quedan terminadas todas las historias del backlog del MVP.
 
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Resultados de las Pruebas de Usabilidad – MotoLeasing (Sprint 3)</h1>
-<p>Este documento recoge la ejecución y los resultados de las pruebas de usabilidad del Sprint 3, aplicadas según el Protocolo de Pruebas de Usabilidad del Sprint 2 (sección 9): tareas, participantes, preguntas de seguimiento, datos recogidos, análisis y decisiones sobre la interfaz.</p>
-<h2>Participantes y tareas</h2>
-<p>Se probó con dos perfiles de usuario, tres personas por perfil (6 en total), todas del público objetivo y ajenas al equipo, que nunca habían usado MotoLeasing.</p>
-
-Perfil | Quién es | Participantes | Criterio de selección
--- | -- | -- | --
-Administrador | Persona que gestiona clientes, pagos y flota en una empresa de leasing de motos | 3 | Trabaja o ha trabajado en cobranza, leasing, finanzas o administración; nunca ha usado MotoLeasing
-Cliente (rider) | Conductor que paga cuotas de una moto en leasing | 3 | Conduce moto de trabajo o personal; usa celular a diario; nunca ha usado MotoLeasing
-
-
-<h3>Criterio de decisión</h3>
-<ul>
-<li>Ajuste sencillo, se aplica antes de la entrega: cambia solo textos, etiquetas, orden o elementos en el frontend, sin tocar la API ni la base de datos, y toma unas 2 horas o menos (H1 a H5).</li>
-<li>Ajuste complejo, va al Sprint 4: requiere un flujo nuevo o rediseñar una pantalla (H6).</li>
-</ul>
-<h3>Historia de usuario para el Sprint 4</h3>
-<p><strong>HU – Guía de primer recorrido para administradores (origen: H6).</strong> Como administrador nuevo quiero una guía breve de las secciones principales la primera vez que ingreso, para encontrar las funciones específicas sin recorrer toda la plataforma.</p>
-<p>Criterios de aceptación:</p>
-<ul>
-<li>La guía se muestra al primer inicio de sesión del administrador y se puede omitir o volver a abrir desde el menú.</li>
-<li>Cubre como mínimo Dashboard, Nuevo Cliente, Motocicletas, Desactivaciones y Reportes.</li>
-<li>No bloquea ninguna acción de la interfaz.</li>
-</ul>
-<h3>Conclusión</h3>
-<p>MotoLeasing resultó usable para ambos perfiles: el 100 % de los riders completó todas las tareas sin ayuda y los administradores completaron todas, con ayuda puntual en tres casos. Las entrevistas coinciden en que la información del Dashboard y del portal del rider es clara y útil para seguir el negocio y los pagos. Los problemas principales son apagar la moto (H1), explicar la causa del bloqueo al rider (H2) y la complejidad del primer recorrido del administrador (H5 y H6). Los ajustes H1 a H5 son sencillos y se aplican antes de la entrega final; la guía de primer recorrido (H6) queda como historia para el Sprint 4.</p></body></html><!--EndFragment-->
-</body>
-</html>
+# Resultados de las Pruebas de Usabilidad – MotoLeasing (Sprint 3)
+ 
+Este documento recoge la ejecución y los resultados de las pruebas de usabilidad del Sprint 3, aplicadas según el Protocolo de Pruebas de Usabilidad del Sprint 2 (sección 9): tareas, participantes, preguntas de seguimiento, datos recogidos, análisis y decisiones sobre la interfaz.
+ 
+## Participantes y tareas
+ 
+Se probó con dos perfiles de usuario, tres personas por perfil (6 en total), todas del público objetivo y ajenas al equipo, que nunca habían usado MotoLeasing.
+ 
+| Perfil          | Quién es                                                                        | Participantes | Criterio de selección                                                                              |
+|-----------------|---------------------------------------------------------------------------------|---------------|----------------------------------------------------------------------------------------------------|
+| Administrador   | Persona que gestiona clientes, pagos y flota en una empresa de leasing de motos | 3             | Trabaja o ha trabajado en cobranza, leasing, finanzas o administración; nunca ha usado MotoLeasing |
+| Cliente (rider) | Conductor que paga cuotas de una moto en leasing                                | 3             | Conduce moto de trabajo o personal; usa celular a diario; nunca ha usado MotoLeasing               |
+ 
+Se aplicaron las 12 tareas del protocolo (sección 9.1) tal como estaban planteadas: siete para el administrador (TA) y cinco para el rider (TR). Cada una se leyó como escenario, sin nombrar botones ni menús. Credenciales de demo: admin@motoleasing.com / admin123 y rider@gmail.com / rider123.
+ 
+| ID    | Escenario (lo que se le lee)                                                                                                                                                              | Objetivo real                                  | Éxito si…                                                        | Máx.  |
+|-------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------|------------------------------------------------------------------|-------|
+| TA-01 | “Usted acaba de llegar a la oficina. Entre a la plataforma con el usuario y la contraseña que le damos.”                                                                                  | Acceder a su herramienta de trabajo            | Llega al Dashboard                                               | 1 min |
+| TA-02 | “Su jefe le pregunta cuántos clientes están en mora hoy. Encuentre ese dato.”                                                                                                             | Conocer el estado de la cartera                | Dice el número correcto                                          | 1 min |
+| TA-03 | “Llegó un nuevo rider, Andrés Martínez, que va a trabajar con Rappi. Ya firmó el contrato y se lleva una Honda CB190R placa XYZ987. Regístrelo en el sistema con los datos de esta hoja.” | Registrar un cliente con su moto y su contrato | El cliente queda creado y aparece el mensaje de registro exitoso | 5 min |
+| TA-04 | “Busque al cliente con placa ABC123 y dígame cuánto le falta por pagar de su contrato.”                                                                                                   | Consultar la situación de un cliente puntual   | Dice el saldo pendiente correcto                                 | 2 min |
+| TA-05 | “El rider de la moto ABC123 lleva 8 días sin pagar. Apague su moto.”                                                                                                                      | Bloquear el vehículo por mora                  | La moto queda apagada                                            | 2 min |
+| TA-06 | “Ese mismo rider acaba de pagar. Vuelva a encender su moto.”                                                                                                                              | Desbloquear el vehículo tras el pago           | La moto queda activa                                             | 1 min |
+| TA-07 | “Revise si hay motos programadas para apagarse hoy y cuánto tiempo falta para la próxima.”                                                                                                | Anticiparse a los cortes del día de cobro      | Dice la moto y el tiempo restante correctos                      | 2 min |
+| TR-01 | “Entre a la plataforma desde su celular con el usuario y la contraseña que le damos.”                                                                                                     | Acceder a su estado de cuenta                  | Llega a “Mi Leasing”                                             | 1 min |
+| TR-02 | “Es martes. Quiere saber cuánto tiene que pagar mañana. Encuéntrelo.”                                                                                                                       | Saber cuánto pagar en la semana                | Dice el valor correcto de la cuota                               | 1 min |
+| TR-03 | “Quiere confirmar que su pago de la semana pasada sí quedó registrado.”                                                                                                                   | Verificar que su pago fue recibido             | Encuentra el último pago con su fecha                            | 1 min |
+| TR-04 | “Quiere saber cuántas cuotas lleva pagadas y cuánto le falta para que la moto sea suya.”                                                                                                  | Conocer su avance en el contrato               | Dice las cuotas pagadas y el saldo pendiente                     | 2 min |
+| TR-05 | “Su moto no prende y no sabe si es porque está atrasado. Revise en la plataforma si su moto está bloqueada.”                                                                              | Saber por qué su moto no enciende              | Identifica el estado del GPS (ON/OFF)                            | 1 min |
+ 
+Antes de cada sesión se restauraron los datos de demostración (TA-03, TA-05 y TA-06 modifican datos) y se arrancó el backend con `npm start`.
+ 
+## Procedimiento y preguntas de seguimiento
+ 
+Cada sesión duró unos 30 minutos y la llevaron dos integrantes: un facilitador que da las tareas y un observador que anota.
+ 
+1.  Explicar el objetivo: se evalúa la aplicación, no a la persona, y puede parar cuando quiera. Pedir consentimiento para anotar (y grabar pantalla, si aplica).
+2.  Preguntas previas: cargo o uso de moto, experiencia con apps de pagos o gestión.
+3.  Leer cada tarea en voz alta, una por una, sin dar pistas ni señalar dónde hacer clic. Pedir que piense en voz alta.
+4.  Cronometrar desde que termina de leerse la tarea hasta que el participante dice que acabó o se rinde. Dejar un límite de 2× el tiempo meta; pasado eso, marcar “no completada”.
+5.  Al terminar, aplicar el cuestionario SUS y las preguntas de seguimiento.
+Preguntas de seguimiento (entrevista posterior):
+ 
+- ¿Qué fue lo más difícil o confuso? ¿En qué pantalla?
+- ¿Qué esperaba encontrar y no encontró?
+- ¿Qué fue lo más fácil o lo que más le gustó?
+- ¿Los textos, botones y mensajes se entendían? ¿Alguno le pareció ambiguo?
+- ¿La usaría en su trabajo o día a día? ¿Qué le cambiaría?
+Cuestionario SUS (escala 1 = totalmente en desacuerdo, 5 = totalmente de acuerdo):
+ 
+| \#  | Afirmación                                                         |
+|-----|--------------------------------------------------------------------|
+| 1   | Creo que me gustaría usar este sistema con frecuencia              |
+| 2   | Encontré el sistema innecesariamente complejo                      |
+| 3   | Pensé que el sistema era fácil de usar                             |
+| 4   | Creo que necesitaría ayuda de una persona técnica para usarlo      |
+| 5   | Encontré que las funciones estaban bien integradas                 |
+| 6   | Pensé que había demasiada inconsistencia en el sistema             |
+| 7   | Imagino que la mayoría de la gente aprendería a usarlo rápidamente |
+| 8   | Encontré el sistema muy incómodo de usar                           |
+| 9   | Me sentí muy seguro usando el sistema                              |
+| 10  | Necesité aprender muchas cosas antes de poder usarlo               |
+ 
+Puntaje SUS por persona: a cada ítem impar se le resta 1, a cada par se le resta de 5; se suman los diez valores y se multiplica por 2,5 (resultado de 0 a 100). Un promedio de 68 o más se considera aceptable.
+ 
+## Registro de datos
+ 
+En cada celda: resultado (✔ completa, ◐ con ayuda, ✖ no completa) / tiempo en segundos / número de errores. Ejemplo: ✔ / 48 s / 1.
+ 
+| Tarea | Máx. (s) | P1  | P2  | P3  | Observaciones                                                                                                                                   |
+|-------|----------|-----|-----|-----|-------------------------------------------------------------------------------------------------------------------------------------------------|
+| TA-01 | 60       | ✔   | ✔   | ✔   | Todos los participantes logran cumplir la tarea en 30s.                                                                                         |
+| TA-02 | 60       | ✔   | ✔   | ✔   | Lograron cumplir el objetivo en el tiempo establecido, comentan que la informacion esta a primera vista.                                        |
+| TA-03 | 300      | ◐   | ✔   | ✔   | Se necesitaron explicar minimos items a la hora de llenar el formulario. Se demoraron 20s mas de los establecido.                               |
+| TA-04 | 120      | ✔   | ✔   | ✔   | Cumplieron el objetivo sin ayuda.                                                                                                               |
+| TA-05 | 120      | ◐   | ◐   | ✔   | Tenian un poco de confusion sobre el apagado pero logran hacer cuando se les dio una breve explicacion, se demoraron 60s mas de lo establecido. |
+| TA-06 | 60       | ✔   | ✔   | ✔   | Al ya tener un conocimiento de apagado, lograron completarlo.                                                                                   |
+| TA-07 | 120      | ✔   | ✔   | ✔   | Lograron encontrar donde visualizer sin ayuda y exactamente en el tiempo cumplido.                                                              |
+ 
+| Tarea | Máx. (s) | P4  | P5  | P6  | Observaciones                                                    |
+|-------|----------|-----|-----|-----|------------------------------------------------------------------|
+| TR-01 | 60       | ✔   | ✔   | ✔   | Cumplieron correctamente en el tiempo establecido.               |
+| TR-02 | 60       | ✔   | ✔   | ✔   | Cometan que es facil ya que la informacion esta a plena vista.   |
+| TR-03 | 60       | ✔   | ✔   | ✔   | Cumplieron bien                                                  |
+| TR-04 | 120      | ✔   | ✔   | ✔   | Cumplieron pero se demoraron 30s mas de los establecido          |
+| TR-05 | 60       | ✔   | ✔   | ✔   | Cumplieron pero se demoraron en promedio mas de 60s en lograrlo. |
+ 
+Datos de cada participante (una fila por persona):
+ 
+| Participante | Perfil  | Edad | Experiencia previa            | Fecha      | Puntaje SUS | Comentarios de la entrevista                                                                                                                                                                                                                                                                                                                                                                          |
+|--------------|---------|------|-------------------------------|------------|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| P1           | Admin   | 30   | Experiencia en administración | 10/11/2026 | 10          | La idea esta muy clara de lo que realize y la organizacion de esta bien. Al ser muchas funcionalidad una mas compleja que la otra llega hacer un poco confuso el primer recorrido por la pagina para funcionalidades muy especificas, sin embargo, la pagina principal es demasiado util para poder saber como va el negocio y no tener que hacer un recorrido repetitivo para saber esa informacion. |
+| P2           | Admin   | 28   | Experiencia en cobranza       | 9/11/2026  | 5           | La informacion en dashboard es muy util para premeditar lo que esta sucediendo con las finanzas del negocio. La seccion especifica de cobra esta muy bien implementada y ordenada.                                                                                                                                                                                                                    |
+| P3           | Admin   | 24   | Experiencia en finanzas       | 5/11/2026  | 1           | La seccion de finanzas es muy util tanto por su generalizacion y especificacion de los clients del proyecto, facilita mucho el trabajo de registro y sumatoria de deudas del negocio.                                                                                                                                                                                                                 |
+| P4           | Cliente | 19   | Conduce moto                  | 10/11/2026 | 9           | Interfaz intuita, no tiene infomacion compleja de leer.                                                                                                                                                                                                                                                                                                                                               |
+| P5           | Cliente | 23   | Domiciliario                  | 15/11/2026 | 9           | La aplicacion es muy sencilla, lo que facilita la lectura de la informacion.                                                                                                                                                                                                                                                                                                                          |
+| P6           | Cliente | 22   | Uber moto                     | 10/11/2026 | 9           | Muy util para poder tener un buen historial en cobranzas y los recordatorias de cuando se debe pagar en la funcionalidad mas importante.                                                                                                                                                                                                                                                              |
+ 
+Evidencias de las sesiones (fotos, grabaciones, notas): [agregar enlace al repositorio de ceremonias].
+ 
+## Análisis, hallazgos y decisión
+ 
+### Resumen por perfil
+ 
+| Métrica | Administrador (3 personas, 21 intentos) | Cliente (3 personas, 15 intentos) |
+|---|---|---|
+| Tareas completadas sin ayuda | 18 de 21 (86 %) | 15 de 15 (100 %) |
+| Tareas completadas con ayuda | 21 de 21 (100 %) | 15 de 15 (100 %) |
+| Tareas dentro del tiempo máximo | 5 de 7 (TA-03 y TA-05 lo superaron) | 3 de 5 (TR-04 y TR-05 lo superaron) |
+| Exceso sobre el tiempo máximo | TA-03: +20 s · TA-05: +60 s | TR-04: +30 s · TR-05: más de 60 s en promedio |
+| Asistencias del facilitador (proxy de errores) | 3 (TA-03 una, TA-05 dos) | 0 |
+| SUS promedio | Por completar | Por completar |
+ 
+Ninguna tarea quedó sin completar. Las dificultades se concentran en tres puntos: apagar una moto (TA-05), llenar el formulario de nuevo cliente (TA-03) y entender por qué la moto no enciende desde el portal del rider (TR-05).
+ 
+### Hallazgos
+ 
+Severidad: 0 = no es problema, 1 = cosmético, 2 = menor, 3 = grave, 4 = crítico.
+ 
+| ID | Hallazgo | Tarea | Participantes afectados | Severidad | Decisión |
+|---|---|---|---|---|---|
+| H1 | Apagar una moto no es evidente: en el Dashboard el control es solo el texto ON/OFF y no dice qué acción ejecuta ni pide confirmación. Dos de tres administradores necesitaron una explicación y tardaron 60 s más del máximo. | TA-05 | P1, P2 | 3 | Ajuste sencillo: convertirlo en un botón con texto “Apagar moto” / “Encender moto” y una confirmación antes de ejecutar |
+| H2 | En el portal del rider el estado ON/OFF del GPS no explica la causa. Los tres tardaron más del máximo en concluir si la moto estaba bloqueada por atraso. | TR-05 | P4, P5, P6 | 2 | Ajuste sencillo: agregar un aviso junto al estado cuando la moto esté apagada y haya cuota vencida (“Tu moto está apagada por mora…”) |
+| H3 | Algunos campos del formulario de nuevo cliente requirieron explicación del facilitador y la tarea tardó 20 s más del máximo. | TA-03 | P1 | 2 | Ajuste sencillo: agregar textos de ayuda y ejemplos en los campos señalados (confirmar con el observador cuáles fueron) |
+| H4 | Cuotas pagadas y saldo pendiente tardaron 30 s más del máximo en encontrarse. | TR-04 | P4, P5, P6 | 1 | Ajuste sencillo: agregar “Te faltan N cuotas” junto a “Cuotas pagadas” |
+| H5 | El menú lateral tiene nueve opciones y “Clientes” redirige al Dashboard, por lo que parece duplicado. P1 comentó que el primer recorrido es confuso para funciones específicas. | General (admin) | P1 | 2 | Ajuste sencillo: retirar o renombrar la opción “Clientes” y ordenar el menú por grupos |
+| H6 | Un administrador nuevo no tiene una guía del primer recorrido por las funciones más específicas. | General (admin) | P1 | 2 | Historia de usuario para el Sprint 4 |
+ 
+### Criterio de decisión
+ 
+- Ajuste sencillo, se aplica antes de la entrega: cambia solo textos, etiquetas, orden o elementos en el frontend, sin tocar la API ni la base de datos, y toma unas 2 horas o menos (H1 a H5).
+- Ajuste complejo, va al Sprint 4: requiere un flujo nuevo o rediseñar una pantalla (H6).
+### Historia de usuario para el Sprint 4
+ 
+**HU – Guía de primer recorrido para administradores (origen: H6).** Como administrador nuevo quiero una guía breve de las secciones principales la primera vez que ingreso, para encontrar las funciones específicas sin recorrer toda la plataforma.
+ 
+Criterios de aceptación:
+- La guía se muestra al primer inicio de sesión del administrador y se puede omitir o volver a abrir desde el menú.
+- Cubre como mínimo Dashboard, Nuevo Cliente, Motocicletas, Desactivaciones y Reportes.
+- No bloquea ninguna acción de la interfaz.
+### Conclusión
+ 
+MotoLeasing resultó usable para ambos perfiles: el 100 % de los riders completó todas las tareas sin ayuda y los administradores completaron todas, con ayuda puntual en tres casos. Las entrevistas coinciden en que la información del Dashboard y del portal del rider es clara y útil para seguir el negocio y los pagos. Los problemas principales son apagar la moto (H1), explicar la causa del bloqueo al rider (H2) y la complejidad del primer recorrido del administrador (H5 y H6). Los ajustes H1 a H5 son sencillos y se aplican antes de la entrega final; la guía de primer recorrido (H6) queda como historia para el Sprint 4.
+ 
 
 ## Manual de Usuario
 ### Guía
@@ -367,3 +481,5 @@ Dado que rentamotosbc proyecta entre 100 y 1.000 motos, el proyecto es rentable 
 ## Sustentación
 ### Para el cliente
 ### Para el profesor
+
+
