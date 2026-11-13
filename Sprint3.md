@@ -105,10 +105,151 @@ Para ejecutarlas: `npm run quality` en la raíz, o `npm test` dentro de `backend
 ## Manual de Usuario
 ### Guía
 
-## Despliegue de la Aplicación
-### Despliegue
-### Accesibilidad
-### Documentación
+# Despliegue de la Aplicación
+ 
+> Documentación del despliegue de MotoLeasing en una máquina virtual de **Google Cloud (Compute Engine)**, a partir del repositorio `OrianaVR/Proyecto_Integrador_2`.
+ 
+## 1. Aplicación desplegada
+ 
+| | |
+|---|---|
+| **Link de la aplicación (frontend)** | http://34.16.32.254 |
+| **Link de la API (backend)** | http://34.16.32.254/api |
+| **Verificación de estado (health)** | http://34.16.32.254/api/health |
+| **Nube pública** | Google Cloud Platform, Compute Engine |
+| **Tipo de despliegue** | Manual, sobre una máquina virtual con procesos administrados por pm2 |
+| **Usuario administrador de prueba** | `admin@motoleasing.com` / `admin123` |
+| **Usuario rider de prueba** | `rider@gmail.com` / `rider123` |
+ 
+## 2. Arquitectura del despliegue
+ 
+Una sola máquina virtual ejecuta los dos componentes del repositorio, y un servidor web (Caddy) funciona como único punto de entrada en el puerto 80.
+ 
+| Componente | Tecnología | Puerto interno | Rol |
+|---|---|---|---|
+| Caddy | Servidor web / proxy inverso | 80 (público) | Recibe todas las peticiones y las reparte |
+| Frontend | Next.js 16 + React 19 + Tailwind | 3000 | Panel administrativo y portal del rider |
+| Backend | Express 5 (Node) | 3001 | API REST, tareas programadas y almacenamiento |
+| pm2 | Administrador de procesos | – | Mantiene frontend y backend en ejecución y los reinicia si fallan |
+ 
+**Enrutamiento de Caddy:**
+ 
+| Ruta | Destino |
+|---|---|
+| `/api/*` | Backend (puerto 3001) |
+| `/uploads/*` | Backend (puerto 3001), comprobantes de pago |
+| Cualquier otra | Frontend (puerto 3000) |
+ 
+Como todo se sirve desde el mismo origen, no hay problemas de CORS entre el frontend y la API.
+ 
+**Persistencia.** El MVP guarda los datos en el archivo `backend/data/db.json` y los comprobantes en `backend/uploads/`, ambos en el disco de la máquina virtual. Al ser un disco persistente, los datos sobreviven a reinicios de la aplicación y de la máquina. El esquema de Prisma para PostgreSQL ya existe en `backend/prisma/schema.prisma` y queda como mejora futura; la capa de datos está aislada en `backend/src/db.js`.
+ 
+## 3. Recursos en Google Cloud
+ 
+| Recurso | Configuración |
+|---|---|
+| Máquina virtual | `motoleasing`, tipo `e2-small` (2 vCPU compartidas, 2 GB de RAM), región `us-central1` |
+| Sistema operativo | Ubuntu 24.04 LTS |
+| Disco de arranque | 20 GB (disco persistente) |
+| IP externa | Estática (`motoleasing-ip`): 34.16.32.254 |
+| Firewall | Tráfico HTTP (puerto 80) y HTTPS (443) permitido |
+| Memoria adicional | Archivo de intercambio (swap) de 2 GB, necesario para compilar Next.js |
+ 
+## 4. Variables de entorno
+ 
+Se guardan en archivos `.env` dentro de la máquina y no se suben al repositorio (el `.gitignore` los ignora).
+ 
+### Backend (`backend/.env`)
+ 
+| Variable | Valor | Para qué sirve |
+|---|---|---|
+| `JWT_SECRET` | Texto aleatorio de 64 caracteres, generado con `openssl` | Firma de los tokens de sesión |
+| `WEBHOOK_SECRET` | Texto aleatorio de 32 caracteres | Protege el webhook de automatización |
+| `PASARELA_EVENTS_SECRET` | Texto aleatorio de 32 caracteres | Protege los eventos de la pasarela de pagos |
+| `FRONTEND_URL` | `http://34.16.32.254` | Origen permitido en CORS |
+ 
+Por defecto, las notificaciones y la pasarela de pagos funcionan en modo **simulado** (`MESSAGING_SIMULATION` y `PASARELA_SIMULACION` en `true`). Para conectar un proveedor real (WhatsApp, n8n, pasarela) se agregan sus credenciales como variables adicionales.
+ 
+### Frontend (`.env.production`)
+ 
+| Variable | Valor | Para qué sirve |
+|---|---|---|
+| `NEXT_PUBLIC_API_URL` | `http://34.16.32.254/api` | Dirección de la API. Se incorpora durante el build, por lo que si cambia hay que volver a compilar |
+ 
+## 5. Proceso de despliegue
+
+El despliegue es manual y se hizo sobre una máquina virtual de Google Cloud. El proceso tiene siete pasos:
+
+| # | Etapa | Qué se hizo |
+|---|---|---|
+| 1 | Crear la máquina virtual | Se creó una instancia `e2-small` con Ubuntu 24.04 LTS en Compute Engine (`us-central1`), con el tráfico HTTP y HTTPS permitido y una IP externa estática. |
+| 2 | Preparar el sistema | Se instaló Node 24 y Git, y se activó memoria de intercambio (swap) de 2 GB para poder compilar Next.js. |
+| 3 | Descargar el código | Se clonó el repositorio `Proyecto_Integrador_2` desde GitHub. |
+| 4 | Configurar el backend | Se instalaron sus dependencias y se creó el archivo `.env` con los secretos (`JWT_SECRET`, `WEBHOOK_SECRET`, `PASARELA_EVENTS_SECRET`) y la dirección del frontend. |
+| 5 | Compilar el frontend | Se definió `NEXT_PUBLIC_API_URL` y se ejecutó `npm run build` para generar la versión de producción. |
+| 6 | Mantener los procesos activos | Se usó pm2 para ejecutar el backend y el frontend, con reinicio automático si fallan o si se reinicia la máquina. |
+| 7 | Publicar con un solo punto de entrada | Se instaló Caddy en el puerto 80: envía `/api` y `/uploads` al backend y el resto al frontend. |
+
+Al final se verificó el despliegue con `GET /api/health` (responde `status: ok`) y entrando a la aplicación con los usuarios de prueba.
+
+Para actualizar la aplicación se ejecuta `git pull`, se reinstalan las dependencias, se recompila el frontend y se reinician los procesos con `pm2 restart all`.
+
+##6. Verificación posterior al despliegue
+ 
+| Prueba | Resultado esperado | ¿Pasó? |
+|---|---|---|
+| Abrir http://34.16.32.254 desde internet | Carga el login | [x] |
+| Abrir http://34.16.32.254/api/health | Responde `status: ok` | [x] |
+| Iniciar sesión como administrador | Entra al dashboard | [x] |
+| Iniciar sesión como rider | Ve solo su estado de cuenta | [ ] |
+| Registrar un cliente con su moto | Queda guardado y aparece en el listado | [ ] |
+| Ejecutar `pm2 restart all` y recargar | Los datos siguen ahí | [ ] |
+ 
+## 7. Actualizar la aplicación
+ 
+Cuando haya cambios en `main`:
+```bash
+cd ~/Proyecto_Integrador_2
+git pull
+cd backend && npm ci && cd ..
+npm ci && npm run build
+pm2 restart all
+```
+ 
+Antes de actualizar o de una sustentación, conviene copiar los datos:
+```bash
+cp ~/Proyecto_Integrador_2/backend/data/db.json ~/db-respaldo.json
+```
+ 
+## 8. Seguridad y resiliencia
+ 
+| Aspecto | Medida |
+|---|---|
+| Secretos | Solo en archivos `.env` de la máquina, ignorados por Git. `JWT_SECRET` propio, no el valor por defecto del código |
+| Autenticación | JWT con roles (administrador y rider) |
+| CORS | El backend solo acepta peticiones del origen configurado en `FRONTEND_URL` |
+| Reinicio automático | pm2 reinicia los procesos si fallan y los vuelve a lanzar si la máquina se reinicia |
+| Escritura de datos | El JSON se escribe de forma atómica (archivo temporal y renombrado), lo que evita archivos corruptos |
+| Respaldo | Copia manual de `db.json` (sección 7) |
+| IP estable | IP externa estática reservada |
+| Limitación conocida | Sin dominio propio la aplicación se sirve por HTTP, de modo que el tráfico no va cifrado. Con un dominio, basta cambiar `:80` por el dominio en el `Caddyfile` y Caddy activa HTTPS automáticamente |
+| Datos de demostración | Las credenciales de prueba son públicas; no se deben cargar datos reales de clientes |
+ 
+## 9. Despliegue mantenible y escalable
+ 
+- El proceso es repetible: son comandos documentados que se ejecutan en el mismo orden en una máquina nueva.
+- Frontend y backend son procesos independientes, así que se pueden reiniciar o actualizar por separado.
+- Para más carga, basta subir el tipo de máquina en Compute Engine sin rediseñar la aplicación. Para crecer más, la capa de datos puede pasar a PostgreSQL (el esquema de Prisma ya está en el repositorio).
+- Mejora futura: automatizar el despliegue con GitHub Actions al hacer merge a `main`, reutilizando el workflow de calidad que ya existe en el repositorio.
+## 10. Costo del despliegue
+ 
+| Concepto | Valor mensual |
+|---|---|
+| Máquina `e2-small` con su disco (estimación de la consola de Google Cloud) | USD 13,23 (aprox. 52.900 COP a 4.000 COP/USD) |
+| IP estática en uso | Incluida mientras esté asociada a la máquina en ejecución |
+| Dominio propio (opcional) | Ver Sección 4 del Caso de Negocio |
+ 
+El costo corre solo mientras la máquina esté encendida. Esto es menor que el costo fijo de infraestructura presupuestado en la Sección 4.2 del Caso de Negocio.
 
 ## Tercera versión (final) del Caso de Negocio
 ## Sección 6. Viabilidad del Proyecto
