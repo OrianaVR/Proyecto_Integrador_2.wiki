@@ -193,9 +193,16 @@ Datos de cada participante (una fila por persona):
 | P5           | Cliente | 23   | Domiciliario                  | 15/11/2026 | 100           | La aplicacion es muy sencilla, lo que facilita la lectura de la informacion.                                                                                                                                                                                                                                                                                                                          |
 | P6           | Cliente | 22   | Uber moto                     | 10/11/2026 | 98           | Muy util para poder tener un buen historial en cobranzas y los recordatorias de cuando se debe pagar en la funcionalidad mas importante.                                                                                                                                                                                                                                                              |
  
-Evidencias de las sesiones (fotos, grabaciones, notas): [agregar enlace al repositorio de ceremonias].
+Evidencias de las sesiones:
  
-<img width="1600" height="739" alt="WhatsApp Image 2026-11-13 at 1 37 46 AM" src="https://github.com/user-attachments/assets/80489dc3-2181-4dc9-bf6c-58fcfca5b0e8" />
+<img width="1000" height="500" alt="WhatsApp Image 2026-11-13 at 1 37 46 AM" src="https://github.com/user-attachments/assets/80489dc3-2181-4dc9-bf6c-58fcfca5b0e8" />
+<img width="100" height="500" alt="WhatsApp Image 2026-11-13 at 1 37 08 AM (3)" src="https://github.com/user-attachments/assets/22cb1d3c-a082-4678-83f7-8aefc65ee5f5" />
+<img width="1000" height="500" alt="WhatsApp Image 2026-11-13 at 1 37 08 AM (3)" src="https://github.com/user-attachments/assets/9ad9c063-d2de-4bfc-b927-daae1605fd95" />
+<img width="1000" height="500" alt="WhatsApp Image 2026-11-13 at 1 37 07 AM" src="https://github.com/user-attachments/assets/8ce2802b-4d97-4a38-bc11-0cd30e9539a1" />
+<img width="1000" height="500" alt="WhatsApp Image 2026-11-13 at 1 37 08 AM (1)" src="https://github.com/user-attachments/assets/430c9c08-87c4-43c2-ae2b-0cd675a6f387" />
+<img width="1000" height="500" alt="WhatsApp Image 2026-11-13 at 1 37 08 AM (2)" src="https://github.com/user-attachments/assets/dbd4ccfa-0225-4b5e-acee-d36fd1277726" />
+<img width="1000" height="500" alt="WhatsApp Image 2026-11-13 at 1 37 08 AM" src="https://github.com/user-attachments/assets/b34ef52e-b65b-4aef-a2af-82699e025905" />
+
 
 ## Análisis, hallazgos y decisión
  
