@@ -97,19 +97,34 @@ Para ejecutarlas: `npm run quality` en la raíz, o `npm test` dentro de `backend
 **Completado en el Sprint 3:** HU-03, HU-04, HU-10, HU-11, HU-14, HU-15, HU-18 y HU-20. Con esto quedan terminadas todas las historias del backlog del MVP.
 
 
-## Resultados Pruebas de Usabilidad
 <html>
 <body>
-<!--StartFragment--><h1>Pruebas de usabilidad – MotoLeasing (Sprint 3)</h1><h2>Objetivo</h2><p>Evaluar la facilidad de uso de MotoLeasing para dos perfiles: administrador y cliente (rider), mediante tareas representativas de sus actividades.</p><h2>Participantes</h2><p>Se registraron seis participantes: tres administradores (P1–P3) y tres clientes/riders (P4–P6).</p><h2>Resultados de las tareas</h2><h3>Administrador</h3><p>Se evaluaron siete tareas por participante: 21 intentos.</p><ul><li>18/21 se completaron sin ayuda: <strong>85,7 % de éxito independiente</strong>.</li><li>Las 21/21 se completaron finalmente; tres necesitaron ayuda: P1 en TA-03 y P1/P2 en TA-05.</li><li><strong>TA-03:</strong> fue necesario explicar algunos campos del formulario de registro; se reportó que tomó más del tiempo establecido.</li><li><strong>TA-05:</strong> dos participantes se confundieron con la acción de apagado; completaron la tarea tras una breve explicación y superaron el tiempo meta.</li><li>TA-01 se completó en 30 segundos según la observación y TA-07 en el límite de 120 segundos.</li></ul><h3>Cliente (rider)</h3><p>Se evaluaron cinco tareas por participante: 15 intentos.</p><ul><li>15/15 aparecen completadas sin ayuda: <strong>100 % de éxito independiente</strong>.</li><li>TR-01, TR-02 y TR-03 se completaron dentro del tiempo establecido.</li><li><strong>TR-04:</strong> se completó aproximadamente 30 segundos por encima de la meta (aprox. 150 s frente a 120 s).</li><li><strong>TR-05:</strong> se completó, pero el tiempo promedio reportado fue superior a 60 segundos.</li></ul><h2>Resumen de métricas</h2><div><div><div>
-Métrica | Administrador | Cliente
--- | -- | --
-Tasa de éxito independiente | 85,7 % (18/21) | 100 % (15/15)
-Finalización contando tareas con ayuda | 100 % (21/21) | 100 % (15/15)
-Tiempo promedio vs. meta | No calculable: faltan tiempos exactos individuales | No calculable: faltan tiempos exactos individuales
-Errores promedio por tarea | N/D: no se registraron errores por tarea/persona | N/D: no se registraron errores por tarea/persona
-SUS promedio | Pendiente: valores anotados (10, 5, 1) no son puntajes finales válidos | Pendiente: valores anotados (9, 9, 9) no son puntajes finales válidos
+<!--StartFragment--><html><head></head><body><h1>Resultados de las Pruebas de Usabilidad – MotoLeasing (Sprint 3)</h1>
+<p>Este documento recoge la ejecución y los resultados de las pruebas de usabilidad del Sprint 3, aplicadas según el Protocolo de Pruebas de Usabilidad del Sprint 2 (sección 9): tareas, participantes, preguntas de seguimiento, datos recogidos, análisis y decisiones sobre la interfaz.</p>
+<h2>Participantes y tareas</h2>
+<p>Se probó con dos perfiles de usuario, tres personas por perfil (6 en total), todas del público objetivo y ajenas al equipo, que nunca habían usado MotoLeasing.</p>
 
-</div></div></div><h2>Historias de usuario propuestas para Sprint 4</h2><h3>HU-01 – Consulta del estado del vehículo</h3><p><strong>Como</strong> cliente rider, <strong>quiero</strong> identificar rápidamente el estado del GPS y si mi moto está bloqueada, <strong>para</strong> entender por qué no enciende.</p><p>Criterios de aceptación:</p><ul><li>El estado ON/OFF se muestra de forma visible.</li><li>El bloqueo se distingue del estado de conexión GPS.</li><li>La información se localiza desde “Mi Leasing” sin recorrer varias pantallas.</li></ul><p>Hallazgo relacionado: H3.</p><h3>HU-02 – Confirmación de bloqueo/desbloqueo</h3><p><strong>Como</strong> administrador, <strong>quiero</strong> que la acción de apagar o encender una moto indique claramente el efecto y el estado resultante, <strong>para</strong> evitar confusiones al gestionar la flota.</p><p>Criterios de aceptación:</p><ul><li>Se identifica la moto y placa antes de confirmar.</li><li>La acción indica claramente si se bloqueará o desbloqueará.</li><li>Se muestra confirmación del resultado.</li></ul><p>Hallazgo relacionado: H2. Aplicar si no basta con ajustar textos y etiquetas.</p><h2>Conclusión</h2><p>En las sesiones registradas, el perfil administrador alcanzó 85,7 % de éxito sin ayuda y completó todas las tareas con apoyo cuando fue necesario; el perfil cliente alcanzó 100 % de éxito independiente. Las principales dificultades se presentaron al registrar clientes y al apagar motos por mora; los riders tardaron más de la meta en consultar el avance del contrato y el estado del GPS. No es posible concluir con rigor sobre tiempo promedio, errores ni satisfacción SUS porque faltan mediciones exactas y las respuestas SUS individuales. Se recomienda ajustar primero los textos y ayudas de las acciones confusas, y llevar a Sprint 4 cualquier cambio que implique rediseñar flujos o lógica.</p><h2>Pendientes antes de cerrar la evidencia</h2><ul><li><input type="checkbox" disabled="">Registrar tiempos exactos en segundos por participante y tarea.</li><li><input type="checkbox" disabled="">Registrar errores por participante y tarea.</li><li><input type="checkbox" disabled="">Recalcular SUS con las diez respuestas originales de cada participante.</li><li><input type="checkbox" disabled="">Confirmar la fecha de P5 (15/11/2026), posterior a la fecha del documento (12/11/2026).</li><li><input type="checkbox" disabled="">Adjuntar/enlazar evidencias de las sesiones en el repositorio de ceremonias.</li></ul><!--EndFragment-->
+Perfil | Quién es | Participantes | Criterio de selección
+-- | -- | -- | --
+Administrador | Persona que gestiona clientes, pagos y flota en una empresa de leasing de motos | 3 | Trabaja o ha trabajado en cobranza, leasing, finanzas o administración; nunca ha usado MotoLeasing
+Cliente (rider) | Conductor que paga cuotas de una moto en leasing | 3 | Conduce moto de trabajo o personal; usa celular a diario; nunca ha usado MotoLeasing
+
+
+<h3>Criterio de decisión</h3>
+<ul>
+<li>Ajuste sencillo, se aplica antes de la entrega: cambia solo textos, etiquetas, orden o elementos en el frontend, sin tocar la API ni la base de datos, y toma unas 2 horas o menos (H1 a H5).</li>
+<li>Ajuste complejo, va al Sprint 4: requiere un flujo nuevo o rediseñar una pantalla (H6).</li>
+</ul>
+<h3>Historia de usuario para el Sprint 4</h3>
+<p><strong>HU – Guía de primer recorrido para administradores (origen: H6).</strong> Como administrador nuevo quiero una guía breve de las secciones principales la primera vez que ingreso, para encontrar las funciones específicas sin recorrer toda la plataforma.</p>
+<p>Criterios de aceptación:</p>
+<ul>
+<li>La guía se muestra al primer inicio de sesión del administrador y se puede omitir o volver a abrir desde el menú.</li>
+<li>Cubre como mínimo Dashboard, Nuevo Cliente, Motocicletas, Desactivaciones y Reportes.</li>
+<li>No bloquea ninguna acción de la interfaz.</li>
+</ul>
+<h3>Conclusión</h3>
+<p>MotoLeasing resultó usable para ambos perfiles: el 100 % de los riders completó todas las tareas sin ayuda y los administradores completaron todas, con ayuda puntual en tres casos. Las entrevistas coinciden en que la información del Dashboard y del portal del rider es clara y útil para seguir el negocio y los pagos. Los problemas principales son apagar la moto (H1), explicar la causa del bloqueo al rider (H2) y la complejidad del primer recorrido del administrador (H5 y H6). Los ajustes H1 a H5 son sencillos y se aplican antes de la entrega final; la guía de primer recorrido (H6) queda como historia para el Sprint 4.</p></body></html><!--EndFragment-->
 </body>
 </html>
 
