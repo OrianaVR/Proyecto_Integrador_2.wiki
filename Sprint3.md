@@ -97,9 +97,7 @@ Para ejecutarlas: `npm run quality` en la raíz, o `npm test` dentro de `backend
 **Completado en el Sprint 3:** HU-03, HU-04, HU-10, HU-11, HU-14, HU-15, HU-18 y HU-20. Con esto quedan terminadas todas las historias del backlog del MVP.
 
 
-# Resultados de las Pruebas de Usabilidad – MotoLeasing (Sprint 3)
- 
-Este documento recoge la ejecución y los resultados de las pruebas de usabilidad del Sprint 3, aplicadas según el Protocolo de Pruebas de Usabilidad del Sprint 2 (sección 9): tareas, participantes, preguntas de seguimiento, datos recogidos, análisis y decisiones sobre la interfaz.
+# Resultados de las Pruebas de Usabilidad
  
 ## Participantes y tareas
  
@@ -127,7 +125,7 @@ Se aplicaron las 12 tareas del protocolo (sección 9.1) tal como estaban plantea
 | TR-04 | “Quiere saber cuántas cuotas lleva pagadas y cuánto le falta para que la moto sea suya.”                                                                                                  | Conocer su avance en el contrato               | Dice las cuotas pagadas y el saldo pendiente                     | 2 min |
 | TR-05 | “Su moto no prende y no sabe si es porque está atrasado. Revise en la plataforma si su moto está bloqueada.”                                                                              | Saber por qué su moto no enciende              | Identifica el estado del GPS (ON/OFF)                            | 1 min |
  
-Antes de cada sesión se restauraron los datos de demostración (TA-03, TA-05 y TA-06 modifican datos) y se arrancó el backend con `npm start`.
+Antes de cada sesión se restauraron los datos de demostración (TA-03, TA-05 y TA-06 modifican datos).
  
 ## Procedimiento y preguntas de seguimiento
  
@@ -227,8 +225,9 @@ Severidad: 0 = no es problema, 1 = cosmético, 2 = menor, 3 = grave, 4 = crític
  
 ### Criterio de decisión
  
-- Ajuste sencillo, se aplica antes de la entrega: cambia solo textos, etiquetas, orden o elementos en el frontend, sin tocar la API ni la base de datos, y toma unas 2 horas o menos (H1 a H5).
+- Ajuste sencillo, se aplica antes de la entrega: cambia solo textos, etiquetas, orden o elementos en el frontend, sin tocar la API ni la base de datos.
 - Ajuste complejo, va al Sprint 4: requiere un flujo nuevo o rediseñar una pantalla (H6).
+
 ### Historia de usuario para el Sprint 4
  
 **HU – Guía de primer recorrido para administradores (origen: H6).** Como administrador nuevo quiero una guía breve de las secciones principales la primera vez que ingreso, para encontrar las funciones específicas sin recorrer toda la plataforma.
