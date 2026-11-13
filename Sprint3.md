@@ -107,8 +107,6 @@ Para ejecutarlas: `npm run quality` en la raíz, o `npm test` dentro de `backend
 
 # Despliegue de la Aplicación
  
-> Documentación del despliegue de MotoLeasing en una máquina virtual de **Google Cloud (Compute Engine)**, a partir del repositorio `OrianaVR/Proyecto_Integrador_2`.
- 
 ## 1. Aplicación desplegada
  
 | | |
