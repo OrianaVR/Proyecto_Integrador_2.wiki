@@ -192,7 +192,7 @@ Al final se verificó el despliegue con `GET /api/health` (responde `status: ok`
 
 Para actualizar la aplicación se ejecuta `git pull`, se reinstalan las dependencias, se recompila el frontend y se reinician los procesos con `pm2 restart all`.
 
-##6. Verificación posterior al despliegue
+## 6. Verificación posterior al despliegue
  
 | Prueba | Resultado esperado | ¿Pasó? |
 |---|---|---|
