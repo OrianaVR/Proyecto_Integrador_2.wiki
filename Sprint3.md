@@ -195,6 +195,8 @@ Datos de cada participante (una fila por persona):
  
 Evidencias de las sesiones (fotos, grabaciones, notas): [agregar enlace al repositorio de ceremonias].
  
+<img width="1600" height="739" alt="WhatsApp Image 2026-11-13 at 1 37 46 AM" src="https://github.com/user-attachments/assets/80489dc3-2181-4dc9-bf6c-58fcfca5b0e8" />
+
 ## Análisis, hallazgos y decisión
  
 ### Resumen por perfil
